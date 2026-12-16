@@ -204,7 +204,7 @@ const config: Config = {
             },
             {
               label: 'Phynexis',
-              href: 'https://apaam.github.io/webpage/',
+              href: 'https://apaam.github.io/phynexis-webpage/',
             },
           ],
         },

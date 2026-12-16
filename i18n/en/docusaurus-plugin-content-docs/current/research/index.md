@@ -14,7 +14,7 @@ Our research group focuses on **Computational Geomechanics**, investigating mult
 
 ## Software Platform
 
-Built on the NetDEM core engine, our group develops the [**Phynexis**](https://apaam.github.io/webpage/) particle simulation platform — a unified system for discrete elements, CFD–DEM coupling, and solid mechanics, scaling from laptops to HPC clusters with a Python interface for everyday research and engineering workflows.
+Built on the NetDEM core engine, our group develops the [**Phynexis**](https://apaam.github.io/phynexis-webpage/) particle simulation platform — a unified system for discrete elements, CFD–DEM coupling, and solid mechanics, scaling from laptops to HPC clusters with a Python interface for everyday research and engineering workflows.
 
 ---
 

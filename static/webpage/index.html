@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redirecting to Phynexis documentation</title>
+<meta http-equiv="refresh" content="0;url=https://apaam.github.io/phynexis-webpage/">
+<link rel="canonical" href="https://apaam.github.io/phynexis-webpage/">
+<script>
+(function () {
+  var p = window.location.pathname;
+  var q = window.location.search;
+  var h = window.location.hash;
+  var target = p.indexOf('/webpage') === 0
+    ? '/phynexis-webpage' + p.slice('/webpage'.length)
+    : '/phynexis-webpage/';
+  window.location.replace(target + q + h);
+})();
+</script>
+</head>
+<body>
+<p>This page has moved to <a href="https://apaam.github.io/phynexis-webpage/">https://apaam.github.io/phynexis-webpage/</a>.</p>
+</body>
+</html>

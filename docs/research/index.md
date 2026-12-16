@@ -14,7 +14,7 @@
 
 ## 软件平台
 
-课题组基于 NetDEM 核心引擎，研发了 [**Phynexis**](https://apaam.github.io/webpage/) 颗粒计算平台——一个统一的离散元、CFD–DEM 耦合与固体力学仿真系统，支持从笔记本到高性能集群的跨尺度计算，并提供 Python 接口以支持日常科研与工程 workflows。
+课题组基于 NetDEM 核心引擎，研发了 [**Phynexis**](https://apaam.github.io/phynexis-webpage/) 颗粒计算平台——一个统一的离散元、CFD–DEM 耦合与固体力学仿真系统，支持从笔记本到高性能集群的跨尺度计算，并提供 Python 接口以支持日常科研与工程 workflows。
 
 ---
 

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page moved — APAAM</title>
+<script>
+(function () {
+  var p = window.location.pathname;
+  if (p === '/webpage' || p.indexOf('/webpage/') === 0) {
+    var rest = p.slice('/webpage'.length) || '/';
+    window.location.replace('/phynexis-webpage' + rest + window.location.search + window.location.hash);
+  }
+})();
+</script>
+</head>
+<body>
+<h1>404 — Page not found</h1>
+<p>If you were looking for the Phynexis documentation, it has moved to <a href="https://apaam.github.io/phynexis-webpage/">https://apaam.github.io/phynexis-webpage/</a>.</p>
+<p><a href="https://apaam.github.io/">Back to the APAAM group website</a></p>
+</body>
+</html>

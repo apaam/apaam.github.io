@@ -2,7 +2,7 @@
 
 APAAM 课题组（应用过程分析与模拟课题组，中山大学土木工程学院）的官方网站，同时是赖正首（Zhengshou Lai，中山大学土木工程学院副教授）的个人学术主页。站点使用 [Docusaurus](https://docusaurus.io/) 构建，默认语言为中文，提供英文版本，线上地址为 <https://apaam.github.io/>。
 
-相关链接：Phynexis 产品文档站 <https://apaam.github.io/webpage/> · GitHub 组织 <https://github.com/apaam>。
+相关链接：Phynexis 产品文档站 <https://apaam.github.io/phynexis-webpage/> · GitHub 组织 <https://github.com/apaam>。
 
 ## 技术栈
 
