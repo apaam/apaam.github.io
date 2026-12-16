@@ -1,16 +1,18 @@
 # APAAM Group Website
 
-这是 APAAM Group（应用过程分析与模拟课题组）的官方网站，同时展示 Zhengshou Lai（中山大学土木工程学院副教授）的个人学术主页。网站使用 [Docusaurus](https://docusaurus.io/) 构建，支持多语言（中文/英文）和现代化的用户体验。
+APAAM 课题组（应用过程分析与模拟课题组，中山大学土木工程学院）的官方网站，同时是赖正首（Zhengshou Lai，中山大学土木工程学院副教授）的个人学术主页。站点使用 [Docusaurus](https://docusaurus.io/) 构建，默认语言为中文，提供英文版本，线上地址为 <https://apaam.github.io/>。
+
+相关链接：Phynexis 产品文档站 <https://apaam.github.io/webpage/> · GitHub 组织 <https://github.com/apaam>。
 
 ## 技术栈
 
-- **框架**: Docusaurus v3.8.1 (React 19)
+- **框架**: Docusaurus v3.10 (React 19)
 - **语言**: TypeScript
 - **样式**: CSS Modules + 全局自定义 CSS
 - **动画**: Framer Motion
 - **数学公式**: KaTeX
-- **多语言**: Docusaurus i18n（中文/英文）
-- **部署**: GitHub Pages
+- **多语言**: Docusaurus i18n（中文默认 / 英文）
+- **部署**: GitHub Pages（GitHub Actions）
 
 ## 环境配置
 
@@ -118,7 +120,7 @@ npm run serve
 
 ## 部署
 
-push 到 `main` 分支后由 GitHub Actions 自动构建并部署到 GitHub Pages。
+push 到 `main` 分支后由 GitHub Actions 自动构建并部署到 GitHub Pages；仓库 Settings → Pages 的 Source 为 GitHub Actions（`build_type: workflow`）。
 
 - 主站点：https://apaam.github.io
 
@@ -126,7 +128,3 @@ push 到 `main` 分支后由 GitHub Actions 自动构建并部署到 GitHub Page
 
 - 邮箱：laizhengsh@mail.sysu.edu.cn
 - GitHub：https://github.com/apaam
-
----
-
-*本网站由 AI 智能助手协助构建与维护*
