@@ -18,13 +18,13 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://lzhshou.github.io',
+  url: 'https://apaam.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   baseUrl: '/',
   trailingSlash: true,
 
-  organizationName: 'lzhshou', // Usually your GitHub org/user name.
-  projectName: 'lzhshou.github.io', // Usually your repo name.
+  organizationName: 'apaam', // Usually your GitHub org/user name.
+  projectName: 'apaam.github.io', // Usually your repo name.
 
   onBrokenLinks: 'warn',
   markdown: {
@@ -65,7 +65,7 @@ const config: Config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/lzhshou/lzhshou.github.io/edit/main/',
+            'https://github.com/apaam/apaam.github.io/edit/main/',
           remarkPlugins: [remarkMath, remarkImageAttributes],
           rehypePlugins: [rehypeKatex],
         },
@@ -79,7 +79,7 @@ const config: Config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/lzhshou/lzhshou.github.io/edit/main/',
+            'https://github.com/apaam/apaam.github.io/edit/main/',
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',

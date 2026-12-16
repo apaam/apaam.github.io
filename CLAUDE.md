@@ -16,7 +16,7 @@ myacademia/                    mywebpage/
 └── 24-assets/        ─────→  static/img/
 ```
 
-- **生产站点**: https://lzhshou.github.io
+- **生产站点**: https://apaam.github.io
 - **默认语言**: 中文 (`zh`)，辅语言: 英文 (`en`)
 - **部署目标**: GitHub Pages (GitHub Actions)
 

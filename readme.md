@@ -120,7 +120,7 @@ npm run serve
 
 push 到 `main` 分支后由 GitHub Actions 自动构建并部署到 GitHub Pages。
 
-- 主站点：https://lzhshou.github.io
+- 主站点：https://apaam.github.io
 
 ## 联系我们
 
