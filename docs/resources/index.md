@@ -70,8 +70,8 @@
 ## 开源项目
 
 ### 我们参与的项目
-- **[NetDEM](https://github.com/apaam/NetDEM)**: 通用离散元计算软件
-- **[CFD-DEM Coupler](https://github.com/apaam/CFD-DEM)**: 流固耦合计算程序
+- **NetDEM**: 通用离散元计算软件（现并入 Phynexis，见 [Phynexis 文档站](https://apaam.github.io/phynexis-webpage/)）
+- **CFD-DEM Coupler**: 流固耦合计算程序
 
 ### 推荐项目
 - **deal.II**: C++有限元库

@@ -66,8 +66,8 @@
 ## Open Source Projects
 
 ### Our Projects
-- **[NetDEM](https://github.com/apaam/NetDEM)**: General-purpose discrete element computing software
-- **[CFD-DEM Coupler](https://github.com/apaam/CFD-DEM)**: Fluid-structure coupling computing program
+- **NetDEM**: General-purpose discrete element computing software (now part of Phynexis; see the [Phynexis documentation](https://apaam.github.io/phynexis-webpage/))
+- **CFD-DEM Coupler**: Fluid-structure coupling computing program
 
 ### Recommended Projects
 - **deal.II**: C++ finite element library
