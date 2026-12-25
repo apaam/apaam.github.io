@@ -14,12 +14,12 @@ export default function Home(): ReactNode {
     <Layout
       title={translate({
         id: 'homepage.title',
-        message: 'APAAM Group | Applied Process Analysis and Modeling',
+        message: '应用过程分析与模拟课题组',
         description: 'The homepage title'
       })}
       description={translate({
         id: 'homepage.description',
-        message: 'Applied Process Analysis and Modeling Group at Sun Yat-sen University',
+        message: 'APAAM 课题组研究颗粒材料、计算岩土力学与多尺度数值模拟。了解团队成员、研究方向、学术成果与教学活动。',
         description: 'The homepage description'
       })}
     >
@@ -28,9 +28,9 @@ export default function Home(): ReactNode {
           <div className={styles.container}>
             <Terrain className={styles.terrain} />
             <div className={styles.heroInner}>
-              <p className={styles.heroAffiliation}>
-                <Translate id="homepage.affiliation">
-                  中山大学 土木工程学院
+              <p className={styles.heroFocus}>
+                <Translate id="homepage.researchFocus">
+                  从微观机理到基础设施
                 </Translate>
               </p>
               <h1 className={styles.heroTitle}>
@@ -45,12 +45,12 @@ export default function Home(): ReactNode {
               )}
               <p className={styles.sectionLead}>
                 <Translate id="homepage.intro">
-                  APAAM 课题组面向计算岩土力学与多尺度数值模拟：从颗粒材料的微观机理出发，发展计算方法与软件工具，沿“机理—表征—预测”的链条，服务于真实基础设施的安全与性能。
+                  颗粒的形状和排列如何影响土体变形？孔隙中的水流如何改变边坡的稳定性？APAAM 课题组从这些问题出发，研究颗粒间的相互作用，开发多尺度模拟方法，评估基础设施在不同工况下的表现。
                 </Translate>
               </p>
               <div className={styles.heroActions}>
                 <Link className={styles.btnPrimary} to="/docs/research">
-                  <Translate id="homepage.cta.research">研究详情</Translate>
+                  <Translate id="homepage.cta.research">了解研究方向</Translate>
                   <span aria-hidden="true">→</span>
                 </Link>
                 <Link className={styles.btnGhost} to="/docs/about">
@@ -68,7 +68,7 @@ export default function Home(): ReactNode {
             </h2>
             <p className={styles.sectionSubtitle}>
               <Translate id="homepage.researchAreasSubtitle">
-                计算岩土、离散元与多物理耦合——算法、软件与工程应用。
+                从颗粒尺度的观测到工程可靠度分析
               </Translate>
             </p>
             <div className={styles.pillarGrid}>
@@ -81,7 +81,7 @@ export default function Home(): ReactNode {
                 </h3>
                 <p className={styles.pillarBody}>
                   <Translate id="research.area1.desc">
-                    从图像到虚拟试样：深度学习重建、虚拟颗粒生成、数据驱动本构
+                    从图像重建颗粒形状，生成虚拟试样，研究材料的应力与应变关系。
                   </Translate>
                 </p>
               </Link>
@@ -94,7 +94,7 @@ export default function Home(): ReactNode {
                 </h3>
                 <p className={styles.pillarBody}>
                   <Translate id="research.area2.desc">
-                    从形态到力学：SDF 统一接触理论、全流程数字化、机器学习加速
+                    用符号距离场描述异形颗粒的接触，研究如何加快计算。
                   </Translate>
                 </p>
               </Link>
@@ -107,7 +107,7 @@ export default function Home(): ReactNode {
                 </h3>
                 <p className={styles.pillarBody}>
                   <Translate id="research.area3.desc">
-                    从孔隙到工程尺度：混合解析 CFD-DEM、相变-破碎耦合、多相流失稳
+                    模拟孔隙中的流动，研究流体与颗粒相互作用引起的失稳。
                   </Translate>
                 </p>
               </Link>
@@ -120,7 +120,7 @@ export default function Home(): ReactNode {
                 </h3>
                 <p className={styles.pillarBody}>
                   <Translate id="research.area4.desc">
-                    从变异到决策：智能勘察优化、旋转各向异性、能量演化失稳判据
+                    分析土体性质的空间变异，研究勘察布点如何影响可靠度评估。
                   </Translate>
                 </p>
               </Link>
@@ -191,7 +191,7 @@ export default function Home(): ReactNode {
           <div className={styles.container}>
             <div className={styles.outroCard}>
               <h2 id="outro-heading" className={styles.outroTitle}>
-                <Translate id="homepage.contact">联系我们</Translate>
+                <Translate id="homepage.contact">学术联系</Translate>
               </h2>
               <p className={styles.outroMail}>
                 <svg className={styles.contactIconSvg} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
@@ -199,11 +199,6 @@ export default function Home(): ReactNode {
                   <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
                 </svg>
                 <Link href="mailto:laizhengsh@mail.sysu.edu.cn">laizhengsh@mail.sysu.edu.cn</Link>
-              </p>
-              <p className={styles.outroAddress}>
-                <Translate id="homepage.address">
-                  珠海市香洲区唐家湾中山大学珠海校区海琴1号
-                </Translate>
               </p>
             </div>
           </div>

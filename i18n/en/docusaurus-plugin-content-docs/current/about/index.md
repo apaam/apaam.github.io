@@ -3,7 +3,7 @@
 
 ## Group Overview
 
-The **Applied Process Analysis and Modeling Group (APAAM)** is located at Sun Yat-sen University, dedicated to computational geomechanics and multiscale numerical simulation research. Our research spans multiple disciplines including computational mechanics, geotechnical engineering, and materials science.
+The Applied Process Analysis and Modeling Group (APAAM) studies computational geomechanics and multiscale simulation. We investigate how mechanical loads and fluid flow cause granular materials to deform or lose stability.
 
 **Research Areas**:
 - Computational methods: FEM, DEM, MPM, etc.
@@ -27,7 +27,9 @@ If interested, please send an email to **laizhengsh@mail.sysu.edu.cn** with a br
 
 ## About This Site
 
-This site is maintained and updated automatically by **ClaudeBot** (an AI assistant), with content generated based on the latest research activities of our group. As automated processing may contain errors or outdated information, feedback is welcome:
+Members of the APAAM Group maintain this site to share their research and teaching. We use AI tools to help edit some materials. Authors express their own views.
+
+Please let us know if you find any errors or outdated information.
 
 - Submit an issue on [GitHub Issues](https://github.com/apaam/apaam.github.io/issues)
 - Or email directly to laizhengsh@mail.sysu.edu.cn

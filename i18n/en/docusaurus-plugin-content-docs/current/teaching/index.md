@@ -21,6 +21,4 @@ View records of [student competition guidance](./competitions).
 
 **Email**: laizhengsh@mail.sysu.edu.cn
 
-**Office**: Haiqin Building 1, Zhuhai Campus, Sun Yat-sen University
-
 Please send your CV and transcripts to apply!

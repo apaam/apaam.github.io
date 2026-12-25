@@ -8,8 +8,8 @@ import remarkImageAttributes from './src/remark/image-attributes';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'Zhengshou Lai',
-  tagline: 'Associate Professor, School of Civil Engineering, Sun Yat-sen University',
+  title: 'APAAM',
+  tagline: 'Applied Process Analysis and Modeling Group',
   favicon: 'img/logo.svg',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -105,8 +105,7 @@ const config: Config = {
   ],
 
   themeConfig: {
-    // Replace with your project's social card
-    image: 'img/docusaurus-social-card.jpg',
+    image: 'img/apaam-social.png',
     colorMode: {
       defaultMode: 'light',
       disableSwitch: false,
@@ -199,10 +198,6 @@ const config: Config = {
               href: 'https://github.com/apaam',
             },
             {
-              label: 'SYSU',
-              href: 'https://civil.sysu.edu.cn/teacher/1740',
-            },
-            {
               label: 'Phynexis',
               href: 'https://apaam.github.io/phynexis-webpage/',
             },
@@ -215,14 +210,10 @@ const config: Config = {
               label: 'footer.email',
               href: 'mailto:laizhengsh@mail.sysu.edu.cn',
             },
-            {
-              label: 'footer.address',
-              to: '/docs/about',
-            },
           ],
         },
       ],
-      copyright: `© ${new Date().getFullYear()} APAAM · Crafted with ClaudeBot`,
+      copyright: `© ${new Date().getFullYear()} APAAM`,
     },
     prism: {
       theme: prismThemes.github,

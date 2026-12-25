@@ -43,10 +43,6 @@
     "message": "GitHub",
     "description": "The label of footer link with label=GitHub linking to https://github.com/apaam"
   },
-  "link.item.label.SYSU": {
-    "message": "SYSU",
-    "description": "The label of footer link with label=SYSU linking to https://civil.sysu.edu.cn/teacher/1740"
-  },
   "link.item.label.Phynexis": {
     "message": "Phynexis",
     "description": "The label of footer link with label=Phynexis linking to https://apaam.github.io/phynexis-webpage/"
@@ -55,12 +51,8 @@
     "message": "laizhengsh@mail.sysu.edu.cn",
     "description": "The label of footer link with label=footer.email linking to mailto:laizhengsh@mail.sysu.edu.cn"
   },
-  "link.item.label.footer.address": {
-    "message": "珠海市香洲区唐家湾中山大学珠海校区海琴1号",
-    "description": "The label of footer link with label=footer.address linking to /docs/about"
-  },
   "copyright": {
-    "message": "© 2026 APAAM · Crafted with ClaudeBot",
+    "message": "© 2026 APAAM",
     "description": "The footer copyright"
   }
 }

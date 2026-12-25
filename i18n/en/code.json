@@ -1,32 +1,32 @@
 {
   "homepage.title": {
-    "message": "APAAM Group | Applied Process Analysis and Modeling",
+    "message": "Applied Process Analysis and Modeling Group",
     "description": "The homepage title"
   },
   "homepage.description": {
-    "message": "Applied Process Analysis and Modeling Group at Sun Yat-sen University",
+    "message": "Explore the APAAM Group’s work on granular materials, computational geomechanics and multiscale simulation, along with our team, publications and teaching.",
     "description": "The homepage description"
   },
   "homepage.labName": {
     "message": "Applied Process Analysis and Modeling Group"
   },
-  "homepage.affiliation": {
-    "message": "School of Civil Engineering, Sun Yat-sen University"
+  "homepage.researchFocus": {
+    "message": "From micromechanics to infrastructure"
   },
   "homepage.cta.research": {
-    "message": "Research Details"
+    "message": "Explore research"
   },
   "homepage.cta.about": {
     "message": "About Us"
   },
   "homepage.intro": {
-    "message": "The APAAM Group works on computational geomechanics and multiscale numerical simulation: starting from the micromechanics of granular materials, we develop computational methods and software tools that, along the chain of mechanism–characterization–prediction, serve the safety and performance of real infrastructures."
+    "message": "How do grain shape and packing affect soil deformation? How does water moving through pores affect slope stability? At APAAM, we study how grains interact and develop multiscale models to assess how infrastructure responds to changing conditions."
   },
   "homepage.scopeHeading": {
     "message": "About the group"
   },
   "homepage.researchAreasSubtitle": {
-    "message": "Computational geomechanics, DEM, and multiphysics coupling—methods, software, and applications."
+    "message": "From individual grains to infrastructure reliability"
   },
   "homepage.pathsHeading": {
     "message": "Explore the site"
@@ -38,25 +38,25 @@
     "message": "Intelligent Characterization"
   },
   "research.area1.desc": {
-    "message": "From images to virtual specimens: deep-learning reconstruction, virtual particle generation, data-driven constitutive modeling"
+    "message": "Reconstruct grain shapes from images and generate virtual specimens to study stress and strain."
   },
   "research.area2": {
     "message": "Irregular Particle DEM"
   },
   "research.area2.desc": {
-    "message": "From morphology to mechanics: SDF unified contact theory, full-process digitization, machine learning acceleration"
+    "message": "Use signed distance fields to model contact between irregular grains and accelerate contact calculations."
   },
   "research.area3": {
     "message": "Multiscale Fluid Coupling"
   },
   "research.area3.desc": {
-    "message": "From pores to engineering scales: hybrid resolved CFD-DEM, phase-change–fracture coupling, multiphase flow instability"
+    "message": "Model pore-scale flow and study instabilities caused by interactions between fluids and grains."
   },
   "research.area4": {
     "message": "Random Field & Reliability"
   },
   "research.area4.desc": {
-    "message": "From variability to decisions: intelligent site-investigation optimization, rotated anisotropy, energy-evolution failure criterion"
+    "message": "Study how soil properties vary in space and how sampling locations affect reliability estimates."
   },
   "homepage.link.research": {
     "message": "Research"
@@ -71,10 +71,7 @@
     "message": "Teaching"
   },
   "homepage.contact": {
-    "message": "Contact"
-  },
-  "homepage.address": {
-    "message": "Haiqin Building No.1, Zhuhai Campus, Sun Yat-sen University, Tangjiawan, Xiangzhou District, Zhuhai"
+    "message": "Academic contact"
   },
   "theme.ErrorPageContent.title": {
     "message": "This page crashed.",
@@ -402,10 +399,6 @@
   "theme.tags.tagsPageTitle": {
     "message": "Tags",
     "description": "The title of the tag list page"
-  },
-  "homepage.department": {
-    "message": "School of Civil Engineering, Sun Yat-sen University",
-    "description": "Department name"
   },
   "homepage.education": {
     "message": "Education",

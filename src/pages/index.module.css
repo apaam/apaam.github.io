@@ -47,7 +47,8 @@
   padding-block: clamp(5rem, 7vw, 7.5rem);
 }
 
-.heroAffiliation {
+.heroFocus {
+  text-wrap: balance;
   display: flex;
   align-items: center;
   gap: 0.85rem;
@@ -58,7 +59,7 @@
   margin: 0 0 1.25rem;
 }
 
-.heroAffiliation::before {
+.heroFocus::before {
   content: '';
   width: 2rem;
   flex: none;
@@ -163,7 +164,7 @@ html[lang^='zh'] .heroTitle {
   color: var(--ink);
 }
 
-.pillarCard:hover, .pathTile:hover {
+.pillarCard:is(:hover, :focus-visible), .pathTile:is(:hover, :focus-visible) {
   color: var(--accent);
   text-decoration: none;
 }
@@ -205,7 +206,7 @@ html[lang^='zh'] .heroTitle {
   font-weight: 400;
 }
 
-.pillarBody, .outroAddress {
+.pillarBody {
   font-size: 0.96rem;
   margin: 0;
   line-height: 1.7;
@@ -273,7 +274,7 @@ html[lang^='zh'] .heroTitle {
     font-size: min(7.15vw, 2.8rem);
   }
 
-  .heroAffiliation { font-size: 0.85rem; margin-bottom: 1rem; }
+  .heroFocus { font-size: 0.85rem; margin-bottom: 1rem; }
   .heroLead { font-size: 1.22rem; }
   .sectionSubtitle { text-wrap: balance; }
   .sectionLead { font-size: 1rem; margin: 1.35rem 0 1.5rem; }

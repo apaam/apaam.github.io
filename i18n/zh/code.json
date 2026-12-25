@@ -1,32 +1,32 @@
 {
   "homepage.title": {
-    "message": "赖正首 | 中山大学土木工程学院",
+    "message": "应用过程分析与模拟课题组",
     "description": "The homepage title"
   },
   "homepage.description": {
-    "message": "中山大学土木工程学院副教授、博士生导师",
+    "message": "APAAM 课题组研究颗粒材料、计算岩土力学与多尺度数值模拟。了解团队成员、研究方向、学术成果与教学活动。",
     "description": "The homepage description"
   },
   "homepage.labName": {
     "message": "应用过程分析与模拟课题组"
   },
-  "homepage.affiliation": {
-    "message": "中山大学 土木工程学院"
+  "homepage.researchFocus": {
+    "message": "从微观机理到基础设施"
   },
   "homepage.cta.research": {
-    "message": "研究详情"
+    "message": "了解研究方向"
   },
   "homepage.cta.about": {
     "message": "关于我们"
   },
   "homepage.intro": {
-    "message": "APAAM 课题组面向计算岩土力学与多尺度数值模拟：从颗粒材料的微观机理出发，发展计算方法与软件工具，沿“机理—表征—预测”的链条，服务于真实基础设施的安全与性能。"
+    "message": "颗粒的形状和排列如何影响土体变形？孔隙中的水流如何改变边坡的稳定性？APAAM 课题组从这些问题出发，研究颗粒间的相互作用，开发多尺度模拟方法，评估基础设施在不同工况下的表现。"
   },
   "homepage.scopeHeading": {
     "message": "课题组简介"
   },
   "homepage.researchAreasSubtitle": {
-    "message": "计算岩土、离散元与多物理耦合——算法、软件与工程应用。"
+    "message": "从颗粒尺度的观测到工程可靠度分析"
   },
   "homepage.pathsHeading": {
     "message": "浏览站点"
@@ -34,10 +34,6 @@
   "homepage.position": {
     "message": "副教授、硕士生导师",
     "description": "Position title"
-  },
-  "homepage.department": {
-    "message": "中山大学 土木工程学院",
-    "description": "Department name"
   },
   "homepage.viewProfile": {
     "message": "查看主页",
@@ -79,34 +75,31 @@
     "message": "教学与指导"
   },
   "homepage.contact": {
-    "message": "联系我们"
-  },
-  "homepage.address": {
-    "message": "珠海市香洲区唐家湾中山大学珠海校区海琴1号"
+    "message": "学术联系"
   },
   "research.area1": {
     "message": "颗粒材料智能表征"
   },
   "research.area1.desc": {
-    "message": "从图像到虚拟试样：深度学习重建、虚拟颗粒生成、数据驱动本构"
+    "message": "从图像重建颗粒形状，生成虚拟试样，研究材料的应力与应变关系。"
   },
   "research.area2": {
     "message": "异形颗粒离散元"
   },
   "research.area2.desc": {
-    "message": "从形态到力学：SDF 统一接触理论、全流程数字化、机器学习加速"
+    "message": "用符号距离场描述异形颗粒的接触，研究如何加快计算。"
   },
   "research.area3": {
     "message": "多尺度流固耦合"
   },
   "research.area3.desc": {
-    "message": "从孔隙到工程尺度：混合解析 CFD-DEM、相变-破碎耦合、多相流失稳"
+    "message": "模拟孔隙中的流动，研究流体与颗粒相互作用引起的失稳。"
   },
   "research.area4": {
     "message": "随机场与可靠度"
   },
   "research.area4.desc": {
-    "message": "从变异到决策：智能勘察优化、旋转各向异性、能量演化失稳判据"
+    "message": "分析土体性质的空间变异，研究勘察布点如何影响可靠度评估。"
   },
   "edu.phd": {
     "message": "博士，土木工程",
