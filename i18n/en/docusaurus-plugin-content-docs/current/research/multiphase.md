@@ -70,7 +70,7 @@ For cross-scale evolution characteristics of gas phase from micro-bubbles to mac
 
 Provides multiscale perspectives for understanding mechanical response mechanisms of granular materials under fluid action, serving:
 
-- **Marine Resource Development**: Deep-sea natural gas hydrate extraction, deep-sea mining
+- **Deep-sea Resource Development**: Natural gas hydrate extraction, deep-sea mining
 - **Infrastructure Safety**: Submarine pipeline stability, breakwater design
 - **Chemical Process Optimization**: Filtration, sedimentation, fluidized bed design
 

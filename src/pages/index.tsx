@@ -3,9 +3,13 @@ import Layout from '@theme/Layout';
 import Translate, {translate} from '@docusaurus/Translate';
 import Link from '@docusaurus/Link';
 
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import Terrain from '../components/Terrain';
 import styles from './index.module.css';
 
 export default function Home(): ReactNode {
+  const {i18n} = useDocusaurusContext();
+
   return (
     <Layout
       title={translate({
@@ -21,26 +25,33 @@ export default function Home(): ReactNode {
     >
       <main className={styles.main}>
         <header className={styles.hero}>
-          <div className={styles.heroBg} aria-hidden />
           <div className={styles.container}>
+            <Terrain className={styles.terrain} />
             <div className={styles.heroInner}>
-              <p className={styles.heroEyebrow}>APAAM</p>
-              <h1 className={styles.heroTitle}>
-                <Translate id="homepage.labName">
-                  应用过程分析与模拟课题组
-                </Translate>
-              </h1>
-              <p className={styles.heroLead}>
-                Applied Process Analysis and Modeling Group
-              </p>
               <p className={styles.heroAffiliation}>
                 <Translate id="homepage.affiliation">
                   中山大学 土木工程学院
                 </Translate>
               </p>
+              <h1 className={styles.heroTitle}>
+                <Translate id="homepage.labName">
+                  应用过程分析与模拟课题组
+                </Translate>
+              </h1>
+              {i18n.currentLocale === 'zh' && (
+                <p className={styles.heroLead} lang="en">
+                  Applied Process Analysis and Modeling Group
+                </p>
+              )}
+              <p className={styles.sectionLead}>
+                <Translate id="homepage.intro">
+                  APAAM 课题组面向计算岩土力学与多尺度数值模拟：从颗粒材料的微观机理出发，发展计算方法与软件工具，沿“机理—表征—预测”的链条，服务于真实基础设施的安全与性能。
+                </Translate>
+              </p>
               <div className={styles.heroActions}>
                 <Link className={styles.btnPrimary} to="/docs/research">
                   <Translate id="homepage.cta.research">研究详情</Translate>
+                  <span aria-hidden="true">→</span>
                 </Link>
                 <Link className={styles.btnGhost} to="/docs/about">
                   <Translate id="homepage.cta.about">关于我们</Translate>
@@ -49,19 +60,6 @@ export default function Home(): ReactNode {
             </div>
           </div>
         </header>
-
-        <section className={styles.scope} aria-labelledby="scope-heading">
-          <div className={styles.container}>
-            <h2 id="scope-heading" className={styles.sectionTitle}>
-              <Translate id="homepage.scopeHeading">课题组简介</Translate>
-            </h2>
-            <p className={styles.sectionLead}>
-              <Translate id="homepage.intro">
-                APAAM课题组致力于计算岩土力学与多尺度数值模拟研究，开发先进的计算方法与软件工具，应用于复杂多物理过程的数值建模、不确定性量化及数据驱动计算研究。
-              </Translate>
-            </p>
-          </div>
-        </section>
 
         <section className={styles.pillars} aria-labelledby="pillars-heading">
           <div className={styles.container}>
@@ -76,53 +74,53 @@ export default function Home(): ReactNode {
             <div className={styles.pillarGrid}>
               <Link to="/docs/research/machine-learning" className={styles.pillarCard}>
                 <div className={styles.pillarImage}>
-                  <img src="/img/research/machine-learning.png" alt="" loading="lazy" />
+                  <img src="/img/research/preview/machine-learning.webp" width={800} height={450} alt="" loading="lazy" />
                 </div>
                 <h3 className={styles.pillarTitle}>
                   <Translate id="research.area1">颗粒材料智能表征</Translate>
                 </h3>
                 <p className={styles.pillarBody}>
                   <Translate id="research.area1.desc">
-                    深度学习图像重建、虚拟颗粒生成、数据驱动本构
+                    从图像到虚拟试样：深度学习重建、虚拟颗粒生成、数据驱动本构
                   </Translate>
                 </p>
               </Link>
               <Link to="/docs/research/algorithms" className={styles.pillarCard}>
                 <div className={styles.pillarImage}>
-                  <img src="/img/research/algorithms.png" alt="" loading="lazy" />
+                  <img src="/img/research/preview/algorithms.webp" width={800} height={450} alt="" loading="lazy" />
                 </div>
                 <h3 className={styles.pillarTitle}>
                   <Translate id="research.area2">异形颗粒离散元</Translate>
                 </h3>
                 <p className={styles.pillarBody}>
                   <Translate id="research.area2.desc">
-                    SDF统一接触理论、全流程数字化、机器学习加速
+                    从形态到力学：SDF 统一接触理论、全流程数字化、机器学习加速
                   </Translate>
                 </p>
               </Link>
               <Link to="/docs/research/multiphase" className={styles.pillarCard}>
                 <div className={styles.pillarImage}>
-                  <img src="/img/research/multiphase.png" alt="" loading="lazy" />
+                  <img src="/img/research/preview/multiphase.webp" width={800} height={450} alt="" loading="lazy" />
                 </div>
                 <h3 className={styles.pillarTitle}>
                   <Translate id="research.area3">多尺度流固耦合</Translate>
                 </h3>
                 <p className={styles.pillarBody}>
                   <Translate id="research.area3.desc">
-                    混合解析CFD-DEM、相变-破碎耦合、多相流失稳
+                    从孔隙到工程尺度：混合解析 CFD-DEM、相变-破碎耦合、多相流失稳
                   </Translate>
                 </p>
               </Link>
               <Link to="/docs/research/random-field" className={styles.pillarCard}>
                 <div className={styles.pillarImage}>
-                  <img src="/img/research/random-field.png" alt="" loading="lazy" />
+                  <img src="/img/research/preview/random-field.webp" width={800} height={450} alt="" loading="lazy" />
                 </div>
                 <h3 className={styles.pillarTitle}>
                   <Translate id="research.area4">随机场与可靠度</Translate>
                 </h3>
                 <p className={styles.pillarBody}>
                   <Translate id="research.area4.desc">
-                    智能勘察优化、旋转各向异性、能量演化失稳判据
+                    从变异到决策：智能勘察优化、旋转各向异性、能量演化失稳判据
                   </Translate>
                 </p>
               </Link>

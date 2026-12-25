@@ -165,3 +165,12 @@ make uninstall                # 卸载 CLI
 - 提交前运行 `npm run typecheck`
 - 图片使用 kebab-case 命名（如 `cfd-dem-framework.png`）
 - PDF 论文存放在 `static/pdf/first-or-correspondence/` 下
+
+## 站点叙事口径（sim2real，2026-12 起）
+
+全家族三站统一品牌主线「从模拟到真实」（Sim2Real）。本分句：**「从微观机理到真实基础设施 / From micromechanics to real infrastructures」**——四个研究方向收拢为一条链：真实颗粒表征 → 保真模拟引擎 → 跨尺度耦合 → 不确定性量化与工程决策。
+
+口径红线：
+- **不点名任何在研数字孪生项目**（北二环、海洋基础设施等不上站）；「数字孪生」只写到研究方法层（感知数据 → 模型更新 → 预测的方法能力）；
+- Infrastructures 合作论文（Li2026 埋地管道爆炸）按既定口径不进本站；
+- 措辞保持学者口吻：方向归方向，成果归成果，不把planned写成shipped。
