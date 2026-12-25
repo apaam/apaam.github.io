@@ -111,14 +111,14 @@ html[lang^='zh'] .heroTitle {
 .btnPrimary, .btnGhost {
   display: inline-flex;
   align-items: center;
-  gap: 1rem;
-  min-height: 46px;
+  gap: 0.45rem;
+  min-height: 40px;
   color: var(--accent);
   font-weight: 600;
 }
 
 .btnPrimary {
-  padding-inline: 1.35rem;
+  padding-inline: 1.125rem;
   border-radius: 3px;
   color: var(--paper);
   background: var(--accent);
