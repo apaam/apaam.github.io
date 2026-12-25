@@ -21,7 +21,7 @@ In the summer of 2026, three members of the group completed their studies. Congr
 - **Haoqin Zhang** (Undergraduate)
   - Thesis: *Study on the Mechanical Characteristics of Flow Around a Flexible Fiber under Different Fixed-Position Constraints*
   - Supervision: Jointly supervised with Prof. Yu Guo (School of Aeronautics and Astronautics, Zhejiang University); the work was carried out as part of Prof. Guo's research project
-  - Honor: SYSU 2026 Outstanding Undergraduate Thesis (university level)
+  - Honor: 2026 Outstanding Undergraduate Thesis (university level)
   - Next step: Recommended for graduate study at the School of Aeronautics and Astronautics, Zhejiang University
 
 We wish them every success in the next stage of their journey, and hope they will stay in touch with the group.

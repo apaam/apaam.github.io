@@ -13,7 +13,6 @@ date: 2024-10-01
 **团队信息：**
 - 参赛队员：郑泽锋、Mo Ziwei、Liang Weilin
 - 指导教师：赖正首
-- 单位：中山大学土木工程学院
 
 ![获奖证书](/img/blog/2024-apmcm-second-prize.jpg)
 

@@ -18,9 +18,9 @@ sidebar_position: 2
 
 5. **Lai, Z.** (2026). Diffusion Model-Based Generation of Virtual Porous Granular Media. 9th Island-Reef Geotechnical Engineering Symposium, Xiamen, China.
 
-6. **Lai, Z.** (2026). Advances in DEM for Irregularly Shaped Particles and Software Development. Science Popularization Forum of the Rock Mechanics Society, Sun Yat-sen University, Guangzhou, China. [Public Lecture]
+6. **Lai, Z.** (2026). Advances in DEM for Irregularly Shaped Particles and Software Development. Science Popularization Forum of the Rock Mechanics Society, Guangzhou, China. [Public Lecture]
 
-7. **Lai, Z.** (2026). Geotechnical Constitutive and Numerical Forum. Sun Yat-sen University, Guangzhou, China. [Academic Exchange]
+7. **Lai, Z.** (2026). Geotechnical Constitutive and Numerical Forum. Guangzhou, China. [Academic Exchange]
 
 ### 2025
 

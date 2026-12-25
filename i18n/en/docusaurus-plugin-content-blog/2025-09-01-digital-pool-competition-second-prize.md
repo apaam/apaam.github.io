@@ -6,21 +6,20 @@ tags: [news, competition, award]
 date: 2025-09-01
 ---
 
-The student team guided by our group won the Second Prize (Numerical Group) in the 1st "Hailutong Cup" Digital Pool Competition and Pioneer Intelligent Computing Special Session, Sun Yat-sen University Internal Competition.
+The student team guided by our group won the Second Prize (Numerical Group) in the 1st “Hailutong Cup” Digital Pool Competition and Pioneer Intelligent Computing Special Session, campus round.
 
 <!-- truncate -->
 
 **Team Information:**
 - Members: Liu Mingjing, Zhang Haoqin, Zhang Biao
 - Supervisor: Zhengshou Lai
-- Affiliation: School of Civil Engineering, Sun Yat-sen University
 
 ![Award Certificate](/img/blog/2025-digital-pool-second-prize.jpg)
 
 <center><em>Award Certificate</em></center>
 
 **Competition Information:**
-- Competition: 1st "Hailutong Cup" Digital Pool Competition and Pioneer Intelligent Computing Special Session, Sun Yat-sen University Internal Competition
+- Competition: 1st “Hailutong Cup” Digital Pool Competition and Pioneer Intelligent Computing Special Session, campus round
 - Award: Second Prize (Numerical Group)
 - Date: September 2025
 

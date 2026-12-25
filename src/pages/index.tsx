@@ -180,7 +180,7 @@ export default function Home(): ReactNode {
                   </svg>
                 </span>
                 <span className={styles.pathLabel}>
-                  <Translate id="homepage.link.teaching">招生信息</Translate>
+                  <Translate id="homepage.link.teaching">教学与指导</Translate>
                 </span>
               </Link>
             </div>

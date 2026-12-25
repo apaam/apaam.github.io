@@ -5,11 +5,7 @@
 
 ## Overview
 
-The Structural Design Competition of the School of Civil Engineering is a school-level academic competition aimed at cultivating students' structural design and innovation capabilities, and deepening their understanding of structural mechanics principles.
-
-- **Organizer**: School of Civil Engineering, Sun Yat-sen University
-- **Participants**: Undergraduate students of the School of Civil Engineering
-- **Format**: Structural design, fabrication, and load testing
+In this departmental competition, undergraduate teams analyze loads, design and build structural models, and test how those models perform under load.
 
 ---
 

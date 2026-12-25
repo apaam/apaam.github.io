@@ -13,7 +13,6 @@ The student team guided by our group won the Second Prize (Undergraduate Group) 
 **Team Information:**
 - Members: Zheng Zefeng, Mo Ziwei, Liang Weilin
 - Supervisor: Zhengshou Lai
-- Affiliation: School of Civil Engineering, Sun Yat-sen University
 
 ![Award Certificate](/img/blog/2024-apmcm-second-prize.jpg)
 

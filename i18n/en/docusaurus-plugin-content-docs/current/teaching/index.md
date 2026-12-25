@@ -21,4 +21,4 @@ View records of [student competition guidance](./competitions).
 
 **Email**: laizhengsh@mail.sysu.edu.cn
 
-Please send your CV and transcripts to apply!
+For questions about courses or student research projects, please email the group.

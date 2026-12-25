@@ -8,7 +8,6 @@
 The "Hailutong Cup" Digital Pool Competition and Pioneer Intelligent Computing Special Session focuses on the interdisciplinary field of marine engineering and intelligent computing.
 
 - **Organizer**: Hailutong and related institutions
-- **Participants**: Sun Yat-sen University students
 - **Format**: Numerical simulation competition
 
 ---

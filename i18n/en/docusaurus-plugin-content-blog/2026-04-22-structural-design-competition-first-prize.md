@@ -1,12 +1,12 @@
 ---
 slug: structural-design-competition-first-prize
-title: Our Students Won First Prize in the 7th Structural Design Competition
+title: Our Students Won First Prize in the 7th Departmental Structural Design Competition
 authors: [lzhshou]
 tags: [news, competition, award]
 date: 2026-04-22
 ---
 
-The results of the 7th Structural Design Competition of the School of Civil Engineering have been announced. The student team "凡事不要太绝队" guided by our group won the First Prize.
+The team “凡事不要太绝队”, advised by our group, won first prize in the seventh departmental structural design competition.
 
 <!-- truncate -->
 
@@ -16,14 +16,13 @@ The results of the 7th Structural Design Competition of the School of Civil Engi
 - Captain: He Junyan
 - Members: He Junyan, Jiang Yihan, Gong Daxuan
 - Supervisor: Zhengshou Lai
-- Affiliation: School of Civil Engineering, Sun Yat-sen University
 
 ![Award Certificate](/img/blog/2026-structural-design-first-prize.jpg)
 
 <center><em>Award Certificate</em></center>
 
 **Competition Information:**
-- Competition: 7th Structural Design Competition, School of Civil Engineering, Sun Yat-sen University
+- Competition: 7th Departmental Structural Design Competition
 - Award: First Prize
 - Date: April 2026
 

@@ -6,10 +6,8 @@ tags: [news]
 date: 2026-04-01
 ---
 
-APAAM 课题组网站正式上线！
-
-本网站将用于展示课题组的研究方向、学术成果、课题组成员以及招生信息。
+APAAM 课题组网站上线了。欢迎了解我们的[研究方向](/docs/research/)、[研究成果](/docs/publications/)和[团队成员](/docs/people/)。
 
 <!-- truncate -->
 
-更多内容即将更新，敬请期待。
+[教学与指导](/docs/teaching/)栏目收录了课程、学生科研项目和竞赛记录。

@@ -14,7 +14,6 @@ The student team "Jiu Tan" from our research group won the Excellence Award in t
 - Team Name: Jiu Tan (玖探队)
 - Members: Lu Yuzhou, Liu Mingjing, Chen Jianying
 - Advisor: Lai Zhengshou
-- Institution: School of Civil Engineering, Sun Yat-sen University
 
 **Research Content:**
 Their work "Comparative Study of Static and Modal Analysis of Offshore Wind Turbine Structures Using SAM and Abaqus" established a finite element model of an offshore wind turbine including tower, nacelle, hub, and simplified blades. Static and modal analyses were conducted using both SAM and Abaqus for comparison.

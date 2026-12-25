@@ -22,7 +22,7 @@
 
 ### 2026
 
-- [土木工程学院第七届结构设计竞赛一等奖](/blog/structural-design-competition-first-prize)
+- [第七届院内结构设计竞赛一等奖](/blog/structural-design-competition-first-prize)
 - [第一届 SAM 国产结构分析软件应用竞赛优秀奖](/blog/sam-cae-competition-excellence-award)
 
 ### 2025
