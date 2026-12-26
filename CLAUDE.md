@@ -183,3 +183,4 @@ make uninstall                # 卸载 CLI
 - **i18n 镜像纪律**：docs/ 任何变更必须同步 `i18n/en/docusaurus-plugin-content-docs/current/` 对应文件（build 不检查缺失）。
 - **单写者纪律**：只 `git add` 本任务文件，提交前 git status 核对；改动直接进 main，推 gitea + origin 双远端。
 
+- **博客布局**：`src/theme/BlogPostPage` 与 `BlogLayout` 为 swizzle 件——博文无标题时右侧栏渲染「本文信息+近期文章」兜底（`.blog-rail`），有标题时渲染原生 TOC；主栏宽度由 custom.css 的 `:has(.blog-rail, .table-of-contents)` 规则控制（7/12），三栏合计必须 12/12，改栏宽时同步核对。

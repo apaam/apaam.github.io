@@ -956,6 +956,69 @@ html {
   line-height: 1.8;
 }
 
+/* Right rail on post pages: post info + recent posts when the post has no
+   headings for the TOC. Same visual voice as the docs TOC — small, muted,
+   hairline-separated. */
+.blog-rail {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--ifm-font-color-secondary);
+  border-left: 1px solid var(--ifm-border-color);
+  padding-left: 1rem;
+}
+
+.blog-rail-block + .blog-rail-block {
+  margin-top: 1.25rem;
+}
+
+.blog-rail-title {
+  margin: 0 0 0.4rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ifm-font-color-secondary);
+}
+
+.blog-rail-line {
+  margin: 0 0 0.3rem;
+}
+
+.blog-rail-tags a {
+  display: inline-block;
+  margin: 0 0.4rem 0.25rem 0;
+  padding: 0 0.55rem;
+  border: 1px solid var(--ifm-border-color);
+  border-radius: 999px;
+  font-size: 0.75rem;
+  color: var(--ifm-font-color-secondary);
+}
+
+.blog-rail-tags a:hover {
+  color: var(--ifm-color-primary);
+  border-color: var(--ifm-color-primary);
+  text-decoration: none;
+}
+
+.blog-rail-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.blog-rail-list li {
+  margin: 0.3rem 0;
+}
+
+.blog-rail-list a {
+  color: var(--ifm-font-color-secondary);
+}
+
+.blog-rail-list a:hover {
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+}
+
 /* Blog metadata (date, reading time, tags) */
 .blog-post-page .margin-vert--md,
 .blog-list-page .margin-vert--md {
@@ -1098,7 +1161,15 @@ html {
   max-width: var(--site-container-width);
 }
 
-/* Blog main content: use 9/12 columns so sidebar + main = 100% width */
+/* Blog list page (no right rail): main takes 9/12 beside the sidebar.
+   Blog post pages carry a right rail (TOC, or the fallback info rail from
+   the swizzled BlogPostPage) — :has keeps those at 7/12 so sidebar + main
+   + rail = 12/12 and the rail stays beside the article. */
 .blog-wrapper .col--7 {
   --ifm-col-width: calc(9/12 * 100%);
+}
+
+.blog-wrapper .row:has(.blog-rail, .table-of-contents) .col--7,
+.blog-wrapper .row:has(.blog-rail, .table-of-contents) .col--9 {
+  --ifm-col-width: calc(7/12 * 100%);
 }
