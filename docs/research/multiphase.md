@@ -14,7 +14,7 @@
 
 ---
 
-![多尺度流固耦合与多相流模拟示意图](/img/research/multiphase.png)
+![多尺度流固耦合与多相流模拟示意图](/img/research/multiphase.webp)
 
 <p align="center"><em>多尺度流固耦合与多相流模拟概念示意图（ClaudeBot生成）</em></p>
 

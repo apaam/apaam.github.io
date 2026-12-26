@@ -16,7 +16,7 @@ Calcareous sand is a widely distributed marine sediment in the South China Sea w
 
 This project innovatively couples the open-source CFD software OpenFOAM with the research group's self-developed NetDEM discrete element program to establish a CFD-DEM numerical simulation platform, combined with laboratory physical experiments to systematically study the drag force characteristics of calcareous sand particles in flow fields.
 
-![CFD-DEM coupled simulation of calcareous sand particle settling](/img/innovation/2023-calcareous-sand.png)
+![CFD-DEM coupled simulation of calcareous sand particle settling](/img/innovation/2023-calcareous-sand.webp)
 
 <p align="center"><em>Conceptual schematic of CFD-DEM coupled settling simulation of calcareous sand particles (ClaudeBot generated)</em></p>
 

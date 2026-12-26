@@ -10,7 +10,7 @@
 
 ---
 
-![异形颗粒离散元方法与智能计算示意图](/img/research/algorithms.png)
+![异形颗粒离散元方法与智能计算示意图](/img/research/algorithms.webp)
 
 <p align="center"><em>异形颗粒离散元方法与智能计算概念示意图（ClaudeBot生成）</em></p>
 

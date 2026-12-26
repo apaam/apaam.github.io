@@ -18,13 +18,13 @@ date: 2026-04-08
 **研究内容：**
 作品《基于SAM与Abaqus的海上风机结构静力与模态分析对比研究》以海上风机为对象，建立包含塔筒、机舱、轮毂及简化叶片的有限元模型，采用SAM与Abaqus进行静力与模态分析对比。
 
-![风机几何模型](/img/blog/image2.png)
+![风机几何模型](/img/blog/2026-sam-cae-geometry.webp)
 
 <center><em>海上风机整体几何模型</em></center>
 
 结果表明SAM与Abaqus在9种典型工况下整体一致性较高。静力分析中塔顶位移相对误差为2.1%~3.5%，最大等效应力相对误差为1.8%~3.2%；模态分析中各阶固有频率相对误差均小于1.5%，验证了国产CAE软件SAM在风电结构分析中的工程适用性。
 
-![分析结果对比](/img/blog/image3.png)
+![分析结果对比](/img/blog/2026-sam-cae-results.webp)
 
 <center><em>典型工况应力与位移云图对比</em></center>
 

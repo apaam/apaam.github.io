@@ -16,7 +16,7 @@ Island reef coral sand is an important construction material for South China Sea
 
 Coral sand particles have irregular shapes and developed internal pores. Traditional spherical particle drag force formulas struggle to accurately describe their hydrodynamic behavior. This project employs the Computational Fluid Dynamics-Discrete Element Method (CFD-DEM) coupled with spherical harmonic virtual particle generation technology to establish a drag force prediction model considering particle morphology.
 
-![CFD-DEM numerical simulation of coral sand drag force](/img/innovation/2024-coral-sand.png)
+![CFD-DEM numerical simulation of coral sand drag force](/img/innovation/2024-coral-sand.webp)
 
 <p align="center"><em>Conceptual schematic of CFD-DEM settling simulation of real-shaped coral sand particles (ClaudeBot generated)</em></p>
 

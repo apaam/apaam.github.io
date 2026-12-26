@@ -16,7 +16,7 @@
 
 本项目响应国家“十五五”规划中关于城市韧性建设和智能决策的战略需求，旨在开发一套基于物理引擎的三维疏散仿真平台，为地下空间的安全设计与应急管理提供科学依据。
 
-![地下空间灾变应急疏散三维仿真示意图](/img/innovation/2026-underground-evacuation.png)
+![地下空间灾变应急疏散三维仿真示意图](/img/innovation/2026-underground-evacuation.webp)
 
 <p align="center"><em>地下空间三层耦合疏散仿真平台概念示意图（ClaudeBot生成）</em></p>
 

@@ -11,3 +11,4 @@ sidebar_position: 0
 - [Software Copyrights](./software)
 - [Patents](./patents)
 - [Books & Standards](./books)
+- [Honors & Awards](./awards)

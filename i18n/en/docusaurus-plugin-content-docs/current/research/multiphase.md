@@ -14,7 +14,7 @@ Fluid-structure coupling systems are ubiquitous in natural and engineering envir
 
 ---
 
-![Multiscale Fluid-Structure Coupling and Multiphase Flow Simulation](/img/research/multiphase.png)
+![Multiscale Fluid-Structure Coupling and Multiphase Flow Simulation](/img/research/multiphase.webp)
 
 <p align="center"><em>Conceptual schematic of multiscale fluid-structure coupling and multiphase flow simulation (ClaudeBot generated)</em></p>
 

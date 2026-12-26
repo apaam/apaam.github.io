@@ -11,3 +11,4 @@ sidebar_position: 0
 - [软件著作权](./software)
 - [授权发明专利](./patents)
 - [专著与标准](./books)
+- [荣誉奖项](./awards)

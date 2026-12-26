@@ -16,7 +16,7 @@ Scientific computing visualization is an important bridge connecting numerical s
 
 With the maturation of GPU ray tracing technology, game-level rendering quality can now be applied in scientific visualization. This project aims to develop a ray tracing-based scientific computing visualization tool to lower the barrier to visualization and enhance rendering realism, providing researchers with more intuitive and aesthetically pleasing presentation tools.
 
-![Ray-traced scientific computing visualization rendering](/img/innovation/2025-scientific-visualization.png)
+![Ray-traced scientific computing visualization rendering](/img/innovation/2025-scientific-visualization.webp)
 
 <p align="center"><em>Conceptual schematic of GPU ray-traced scientific computing visualization (ClaudeBot generated)</em></p>
 

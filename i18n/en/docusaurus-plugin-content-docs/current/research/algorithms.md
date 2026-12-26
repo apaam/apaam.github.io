@@ -10,7 +10,7 @@ Addressing the core bottleneck of "difficult morphology characterization, low co
 
 ---
 
-![Irregular Particle DEM Methods and Intelligent Computing](/img/research/algorithms.png)
+![Irregular Particle DEM Methods and Intelligent Computing](/img/research/algorithms.webp)
 
 <p align="center"><em>Conceptual schematic of irregular particle DEM methods and intelligent computing (ClaudeBot generated)</em></p>
 

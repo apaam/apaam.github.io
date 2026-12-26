@@ -11,3 +11,8 @@ The APAAM website is live. Explore our [research](/en/docs/research/), browse ou
 <!-- truncate -->
 
 The [teaching section](/en/docs/teaching/) covers courses, student projects and competitions.
+---
+
+![Homepage of the group website (screenshot)](/img/blog/2026-site-launch-homepage.webp)
+
+<p align="center"><em>Homepage of the group website (screenshot)</em></p>

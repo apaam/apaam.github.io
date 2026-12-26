@@ -16,7 +16,7 @@
 
 珊瑚砂颗粒具有形态不规则、内部孔隙发育等特点，传统的球形颗粒拖曳力公式难以准确描述其水动力行为。本项目采用计算流体力学-离散元耦合方法（CFD-DEM），结合球谐函数虚拟颗粒生成技术，建立考虑颗粒形态特征的拖曳力预测模型。
 
-![岛礁珊瑚砂拖曳力CFD-DEM数值模拟示意图](/img/innovation/2024-coral-sand.png)
+![岛礁珊瑚砂拖曳力CFD-DEM数值模拟示意图](/img/innovation/2024-coral-sand.webp)
 
 <p align="center"><em>真实形态珊瑚砂颗粒CFD-DEM沉降模拟概念示意图（ClaudeBot生成）</em></p>
 

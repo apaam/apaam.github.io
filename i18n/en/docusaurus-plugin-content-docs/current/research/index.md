@@ -16,7 +16,7 @@ To apply these models to infrastructure, we also study site variability. We use 
 
 ## Software Platform
 
-Built on the NetDEM core engine, our group develops the [**Phynexis**](https://apaam.github.io/phynexis-webpage/) particle simulation platform — a unified system for discrete elements, CFD–DEM coupling, and solid mechanics, scaling from laptops to HPC clusters with a Python interface for everyday research and engineering workflows.
+Built on the NetDEM core engine, our group develops the [**Phynexis**](https://apaam.github.io/phynexis-webpage/) general particle-computing platform. Its backbone is the **parsim** parallel-simulation framework — each simulation is a scene graph driven by operators — carrying method modules for discrete elements (NetDEM: sphere, GJK, and SDF contact for arbitrary shapes), CFD–DEM fluid coupling (FVMDEM, including multiphase and three-phase solvers), finite elements (netfem), and machine learning (NetSDF/NetSPF neural shape representations, ANN contact solvers). Hybrid OpenMP/MPI parallelism scales it from laptops to HPC clusters, and the Python interface supports everyday research and engineering workflows.
 
 ## Digital Twin Methodology
 

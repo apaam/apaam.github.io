@@ -19,7 +19,7 @@ The SAM Structural Analysis Software Application Competition (also known as the 
 
 The work "Comparative Study of Static and Modal Analysis of Offshore Wind Turbine Structures Using SAM and Abaqus" established a finite element model of an offshore wind turbine including tower, nacelle, hub, and simplified blades. Static and modal analyses were conducted using both SAM and Abaqus for comparison.
 
-![Wind Turbine Model](/img/blog/image2.png)
+![Wind Turbine Model](/img/blog/2026-sam-cae-geometry.webp)
 
 <center><em>Offshore wind turbine geometry model</em></center>
 
@@ -27,7 +27,7 @@ Results showed high consistency between the two software across 9 typical workin
 - Static analysis: tower top displacement relative error 2.1%~3.5%, maximum equivalent stress relative error 1.8%~3.2%
 - Modal analysis: natural frequency relative error for all modes less than 1.5%
 
-![Analysis Results Comparison](/img/blog/image3.png)
+![Analysis Results Comparison](/img/blog/2026-sam-cae-results.webp)
 
 <center><em>Stress and displacement contour comparison under typical working conditions</em></center>
 

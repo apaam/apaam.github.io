@@ -10,7 +10,7 @@ Integrating **artificial intelligence** with **experimental geomechanics**, we a
 
 ---
 
-![Intelligent Characterization and Data-Driven Modeling of Granular Materials](/img/research/machine-learning.png)
+![Intelligent Characterization and Data-Driven Modeling of Granular Materials](/img/research/machine-learning.webp)
 
 <p align="center"><em>Conceptual schematic of intelligent characterization and data-driven modeling of granular materials (ClaudeBot generated)</em></p>
 

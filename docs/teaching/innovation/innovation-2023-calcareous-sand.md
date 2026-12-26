@@ -16,7 +16,7 @@
 
 本项目创新性地将开源CFD软件OpenFOAM与课题组自研的NetDEM离散元程序耦合，建立CFD-DEM数值模拟平台，并结合室内物理试验，系统研究钙质砂颗粒在流场中的拖曳力特性。
 
-![南海钙质砂拖曳力CFD-DEM耦合数值模拟示意图](/img/innovation/2023-calcareous-sand.png)
+![南海钙质砂拖曳力CFD-DEM耦合数值模拟示意图](/img/innovation/2023-calcareous-sand.webp)
 
 <p align="center"><em>钙质砂颗粒CFD-DEM耦合沉降模拟概念示意图（ClaudeBot生成）</em></p>
 

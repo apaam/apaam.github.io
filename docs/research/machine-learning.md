@@ -10,7 +10,7 @@
 
 ---
 
-![颗粒材料智能表征与数据驱动建模示意图](/img/research/machine-learning.png)
+![颗粒材料智能表征与数据驱动建模示意图](/img/research/machine-learning.webp)
 
 <p align="center"><em>颗粒材料智能表征与数据驱动建模概念示意图（ClaudeBot生成）</em></p>
 
