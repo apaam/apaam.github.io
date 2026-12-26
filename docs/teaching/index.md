@@ -7,10 +7,10 @@
 
 ## 授课课程
 
-- [工程制图与CAD](./courses/engineering-drawing)
-- [线性代数](./courses/linear-algebra)
-- [高等计算力学](./courses/advanced-computational-mechanics)
-- [离散介质计算方法](./courses/discrete-media-methods)
+- [![](/img/courses/engineering-drawing.svg) 工程制图与CAD](./courses/engineering-drawing)
+- [![](/img/courses/linear-algebra.svg) 线性代数](./courses/linear-algebra)
+- [![](/img/courses/advanced-computational-mechanics.svg) 高等计算力学](./courses/advanced-computational-mechanics)
+- [![](/img/courses/discrete-media-methods.svg) 离散介质计算方法](./courses/discrete-media-methods)
 
 ## 大创项目
 

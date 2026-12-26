@@ -2,10 +2,10 @@
 
 ## Courses
 
-- [Engineering Drawing & CAD](./courses/engineering-drawing)
-- [Linear Algebra](./courses/linear-algebra)
-- [Advanced Computational Mechanics](./courses/advanced-computational-mechanics)
-- [Computational Methods for Discrete Media](./courses/discrete-media-methods)
+- [![](/img/courses/engineering-drawing.svg) Engineering Drawing & CAD](./courses/engineering-drawing)
+- [![](/img/courses/linear-algebra.svg) Linear Algebra](./courses/linear-algebra)
+- [![](/img/courses/advanced-computational-mechanics.svg) Advanced Computational Mechanics](./courses/advanced-computational-mechanics)
+- [![](/img/courses/discrete-media-methods.svg) Computational Methods for Discrete Media](./courses/discrete-media-methods)
 
 ## Innovation Projects
 

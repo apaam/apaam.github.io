@@ -9,14 +9,27 @@
 
 ## 研究方向
 
-- [**颗粒材料智能表征与数据驱动建模**](machine-learning) — 深度学习图像重建、虚拟颗粒生成、数据驱动本构
-- [**异形颗粒离散元方法与智能计算**](algorithms) — SDF统一接触理论、全流程数字化技术、机器学习加速
-- [**多尺度流固耦合与多相流模拟**](multiphase) — 混合解析CFD-DEM框架、相变-破碎耦合、多相流失稳机理
-- [**随机场建模与岩土工程可靠度**](random-field) — 智能勘察优化、旋转各向异性、能量演化失稳判据
+- [![](/img/research/preview/machine-learning.webp) **颗粒材料智能表征与数据驱动建模**](machine-learning)
+  深度学习图像重建、虚拟颗粒生成、数据驱动本构
+- [![](/img/research/preview/algorithms.webp) **异形颗粒离散元方法与智能计算**](algorithms)
+  SDF统一接触理论、全流程数字化技术、机器学习加速
+- [![](/img/research/preview/multiphase.webp) **多尺度流固耦合与多相流模拟**](multiphase)
+  混合解析CFD-DEM框架、相变-破碎耦合、多相流失稳机理
+- [![](/img/research/preview/random-field.webp) **随机场建模与岩土工程可靠度**](random-field)
+  智能勘察优化、旋转各向异性、能量演化失稳判据
 
 ## 软件平台
 
-课题组基于 NetDEM 核心引擎，研发了 [**Phynexis**](https://apaam.github.io/phynexis-webpage/) 通用颗粒计算平台。平台以 **parsim** 并行仿真框架为骨架——把一次仿真组织为场景图，由算子驱动各求解器——之上挂载离散元（NetDEM，球体/GJK/SDF 任意形状接触）、CFD–DEM 流固耦合（FVMDEM，含多相流与三相求解器）、有限元（netfem）与机器学习（NetSDF/NetSPF 神经形状表征、ANN 接触求解）等方法模块，支持 OpenMP/MPI 混合并行，从笔记本扩展到高性能集群，并通过 Python 接口支持日常科研与工程工作流。
+课题组基于 NetDEM 研发了颗粒计算平台 [**Phynexis**](https://apaam.github.io/phynexis-webpage/)。并行仿真框架 **parsim** 将一次仿真组织成场景图，由算子驱动各个求解器并传递数据。
+
+| 计算方法 | 模块与用途 |
+| --- | --- |
+| 离散元 | **NetDEM** 计算球体与异形颗粒的接触，支持 GJK 算法与符号距离场。 |
+| 流固耦合 | **FVMDEM** 耦合流体与颗粒运动，支持多相流与三相流计算。 |
+| 有限元 | **netfem** 模拟固体的变形。 |
+| 机器学习 | **NetSDF** 和 **NetSPF** 表征颗粒形状，神经网络也可用于估计接触力。 |
+
+日常算例可以用 Python 接口编写。通过 OpenMP 和 MPI 混合并行，同一套工作流程可以从笔记本扩展到高性能集群。
 
 ## 数字孪生方法
 

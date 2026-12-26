@@ -1242,3 +1242,58 @@ aside h3[class*='sidebar'] {
 .table-of-contents__link--active {
   font-weight: 600;
 }
+
+/* Illustrated indexes stay ordinary lists and links in the Markdown source. */
+.markdown ul:has(> li > a[href*="/research/machine-learning"] > img),
+.markdown ul:has(> li > a[href*="/teaching/courses/"] > img) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.6rem 1.25rem;
+  margin-block: 1.4rem 2.25rem;
+  padding: 0;
+  list-style: none;
+}
+.markdown li:has(> a[href*="/research/"] > img),
+.markdown li:has(> a[href*="/teaching/courses/"] > img) {
+  margin: 0;
+  line-height: 1.65;
+  color: var(--ifm-font-color-secondary);
+  font-size: .94rem;
+}
+.markdown a[href*="/research/"]:has(> img) {
+  display: block;
+  line-height: 1.5;
+  font-size: 1.04rem;
+  margin-bottom: .45rem;
+}
+.markdown a[href*="/research/"] > img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 0 0 .85rem;
+  border-radius: 6px;
+}
+.markdown a[href*="/teaching/courses/"]:has(> img) {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  height: 100%;
+  padding: .85rem;
+  font-weight: 600;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+}
+.markdown a[href*="/teaching/courses/"] > img {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  padding: 7px;
+  margin: 0;
+  background-color: #e5f2ee;
+  border-radius: 8px;
+}
+
+@media (max-width: 640px) {
+  .markdown ul:has(> li > a[href*="/research/machine-learning"] > img),
+  .markdown ul:has(> li > a[href*="/teaching/courses/"] > img) { grid-template-columns: 1fr; }
+}
