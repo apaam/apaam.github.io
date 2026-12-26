@@ -960,7 +960,7 @@ html {
    headings for the TOC. Same visual voice as the docs TOC — small, muted,
    hairline-separated. */
 .blog-rail {
-  font-size: 0.8125rem;
+  font-size: var(--side-rail-font);
   line-height: 1.6;
   color: var(--ifm-font-color-secondary);
   border-left: 1px solid var(--ifm-border-color);
@@ -973,7 +973,7 @@ html {
 
 .blog-rail-title {
   margin: 0 0 0.4rem;
-  font-size: 0.72rem;
+  font-size: var(--side-rail-title-font);
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1172,4 +1172,73 @@ html {
 .blog-wrapper .row:has(.blog-rail, .table-of-contents) .col--7,
 .blog-wrapper .row:has(.blog-rail, .table-of-contents) .col--9 {
   --ifm-col-width: calc(7/12 * 100%);
+}
+
+/* ============================================================================
+   Unified sidebar system (2026-12)
+   左栏 = 导航：14px，正文墨色，悬停/选中转主题色，无背景块。
+   右栏 = 阅读辅助（TOC / 博客右栏）：13px，次要色，悬停/选中主题色，
+   1px 左边线 + 1rem 内边距，栏标题统一 12px 大写留字间距。
+   文档树 / 博客归档共用左栏规范；TOC / blog-rail 共用右栏规范。
+   ============================================================================ */
+
+:root {
+  --side-nav-font: 0.875rem;
+  --side-rail-font: 0.8125rem;
+  --side-rail-title-font: 0.72rem;
+}
+
+/* 左栏 · 博客归档链接对齐文档树。
+   双写类名提优先级：主题的路由级 CSS 在 custom.css 之后加载，
+   单类选择器赢不了 CSS module 哈希类。 */
+aside [class*='sidebarItemTitle'] {
+  font-size: var(--side-rail-title-font);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ifm-font-color-secondary);
+}
+
+aside [class*='sidebarItemLink'] {
+  font-size: var(--side-nav-font);
+  line-height: 1.55;
+  color: var(--ifm-font-color-base);
+  transition: color 0.15s ease;
+}
+
+aside [class*='sidebarItemLink']:hover {
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+}
+
+/* 年份分组标题（h3）与栏标题同语言 */
+aside nav[class*='sidebar'] h3,
+aside h3[class*='sidebar'] {
+  font-size: var(--side-rail-title-font);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ifm-font-color-secondary);
+}
+
+/* 右栏 · TOC 与博客右栏同语言 */
+.table-of-contents {
+  font-size: var(--side-rail-font);
+  line-height: 1.6;
+}
+
+.table-of-contents__link {
+  color: var(--ifm-font-color-secondary);
+  padding: 0.15rem 0;
+  transition: color 0.15s ease;
+}
+
+.table-of-contents__link:hover,
+.table-of-contents__link--active {
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+}
+
+.table-of-contents__link--active {
+  font-weight: 600;
 }
