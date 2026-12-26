@@ -4,7 +4,6 @@ import Translate, {translate} from '@docusaurus/Translate';
 import Link from '@docusaurus/Link';
 
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import Terrain from '../components/Terrain';
 import styles from './index.module.css';
 
 export default function Home(): ReactNode {
@@ -26,7 +25,15 @@ export default function Home(): ReactNode {
       <main className={styles.main}>
         <header className={styles.hero}>
           <div className={styles.container}>
-            <Terrain className={styles.terrain} />
+            <img
+              className={styles.terrain}
+              src="/img/hero-apaam.webp"
+              alt=""
+              aria-hidden="true"
+              fetchPriority="high"
+              width={1800}
+              height={1350}
+            />
             <div className={styles.heroInner}>
               <p className={styles.heroFocus}>
                 <Translate id="homepage.researchFocus">
