@@ -174,3 +174,12 @@ make uninstall                # 卸载 CLI
 - **不点名任何在研数字孪生项目**（北二环、海洋基础设施等不上站）；「数字孪生」只写到研究方法层（感知数据 → 模型更新 → 预测的方法能力）；
 - Infrastructures 合作论文（Li2026 埋地管道爆炸）按既定口径不进本站；
 - 措辞保持学者口吻：方向归方向，成果归成果，不把planned写成shipped。
+## 图像与内容维护约定（2026-12 起）
+
+- **题图规格**：docs/blog 题图统一 webp，宽 ≤1600px、≤250KB；旧 PNG 大图换新后删除原文件并同步改 zh/en 两处引用。
+- **生成图纪律**：文生图（`xiaohe image generate`，Seedream）只作**示意图/题图**；纪实类内容（毕业典礼、竞赛实拍等）无真实素材就不配图，不得用生成图冒充实拍照片。prompt 留存 `tmp/prompts/`。
+- **孤儿清理**：删除静态图前全仓 grep（docs/blog/i18n/src）确认零引用；Docusaurus 模板自带图（docusaurus*.png 等）不随仓库保留。
+- **awards 页数据源**：`docs/publications/awards.md` 的唯一取数源是 myacademia `14-awards/awards.md`，只收录已正式公布的奖项；未获批项目、经费金额不上站；更新时 zh/en 镜像同步。
+- **i18n 镜像纪律**：docs/ 任何变更必须同步 `i18n/en/docusaurus-plugin-content-docs/current/` 对应文件（build 不检查缺失）。
+- **单写者纪律**：只 `git add` 本任务文件，提交前 git status 核对；改动直接进 main，推 gitea + origin 双远端。
+
