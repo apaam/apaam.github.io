@@ -31,8 +31,8 @@ export default function Home(): ReactNode {
               alt=""
               aria-hidden="true"
               fetchPriority="high"
-              width={2200}
-              height={943}
+              width={1800}
+              height={1350}
             />
             <div className={styles.heroInner}>
               <p className={styles.heroFocus}>
