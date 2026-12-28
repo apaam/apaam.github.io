@@ -1,19 +1,19 @@
 ---
 slug: agent-develop-competition
-title: Civil Engineering Student Teams Won Second and Third Prizes in the First SYSU Agent Development Competition
+title: Our Group's Student Team Won Third Prize in the First SYSU Agent Development Competition
 authors: [lzhshou]
 tags: [news, competition, award]
 date: 2026-12-25
 ---
 
-On December 20, 2026, the first Agent Development Competition, hosted by the School of Intelligent Systems Engineering at Sun Yat-sen University, concluded successfully at the Shenzhen campus. Two student teams from the School of Civil Engineering won awards: “火灵·厌氧反应器智能诊断 Agent” (Second Prize) and “GeoSim Agent：岩土数值模拟科研智能体” (Third Prize).
+On December 20, 2026, the first Agent Development Competition, hosted by the School of Intelligent Systems Engineering at Sun Yat-sen University, concluded successfully at the Shenzhen campus. The team “GeoSim Agent：岩土数值模拟科研智能体”, advised by our group, won Third Prize, while another student team from the School of Civil Engineering, “火灵·厌氧反应器智能诊断 Agent”, won Second Prize.
 
 <!-- truncate -->
 
 **Award-winning Teams:**
 
 - Second Prize: “火灵·厌氧反应器智能诊断 Agent” — Liu Shanmiao (School of Civil Engineering), Lin Feng (School of Civil Engineering), Wei Xiqing (School of Software Engineering)
-- Third Prize: “GeoSim Agent：岩土数值模拟科研智能体” — Li Xudong, Lu Wen, Song Jiale (all from the School of Civil Engineering)
+- Third Prize: “GeoSim Agent：岩土数值模拟科研智能体” — Li Xudong, Lu Wen, Song Jiale (all from the School of Civil Engineering), a student team advised by our group
 
 ![Award List](/img/blog/2026-agent-competition-awards.jpg)
 
@@ -22,7 +22,7 @@ On December 20, 2026, the first Agent Development Competition, hosted by the Sch
 **Competition Information:**
 
 - Competition: The 1st Agent Development Competition, School of Intelligent Systems Engineering, Sun Yat-sen University
-- Awards: one Second Prize and one Third Prize
+- Awards: one Third Prize (another student team from the School of Civil Engineering won one Second Prize)
 - Final Defense: December 20, 2026, East 2-101, Shenzhen Campus
 
 ---
