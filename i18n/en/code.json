@@ -4,7 +4,7 @@
     "description": "The homepage title"
   },
   "homepage.description": {
-    "message": "Explore the APAAM Group’s work on granular materials, computational geomechanics and multiscale simulation, along with our team, publications and teaching.",
+    "message": "Meet the people of APAAM, explore our research on granular materials and soil, and share a few moments from student projects and group life.",
     "description": "The homepage description"
   },
   "homepage.labName": {
@@ -20,7 +20,7 @@
     "message": "About Us"
   },
   "homepage.intro": {
-    "message": "How do grain shape and packing affect soil deformation? How does water moving through pores affect slope stability? At APAAM, we study how grains interact and develop multiscale models to assess how infrastructure responds to changing conditions."
+    "message": "We study how soil, grains and water interact. Each of us follows a different question. When a plot puzzles you or an experiment takes a surprising turn, pull up a chair and let’s work it out together."
   },
   "homepage.scopeHeading": {
     "message": "About the group"

@@ -20,15 +20,15 @@
     "description": "Navbar item with label nav.publications"
   },
   "item.label.nav.teaching": {
-    "message": "Teaching",
+    "message": "Learning",
     "description": "Navbar item with label nav.teaching"
-  },
-  "item.label.nav.blog": {
-    "message": "Blog",
-    "description": "Navbar item with label nav.blog"
   },
   "item.label.nav.about": {
     "message": "About",
     "description": "Navbar item with label nav.about"
+  },
+  "item.label.nav.life": {
+    "message": "Group life",
+    "description": "Group journal"
   }
 }

@@ -139,9 +139,9 @@ const config: Config = {
           label: 'nav.teaching',
         },
         {
-          to: '/blog',
+          to: '/life',
           position: 'left',
-          label: 'nav.blog',
+          label: 'nav.life',
         },
         {
           to: '/docs/about',
@@ -175,6 +175,14 @@ const config: Config = {
             {
               label: 'nav.teaching',
               to: '/docs/teaching',
+            },
+            {
+              label: 'nav.life',
+              to: '/life',
+            },
+            {
+              label: 'nav.blog',
+              to: '/blog',
             },
             {
               label: 'nav.about',

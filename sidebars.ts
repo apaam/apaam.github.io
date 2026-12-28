@@ -55,7 +55,7 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category',
-      label: '竞赛指导',
+      label: '团队竞赛',
       link: { type: 'doc', id: 'teaching/competitions/index' },
       collapsed: true,
       items: [

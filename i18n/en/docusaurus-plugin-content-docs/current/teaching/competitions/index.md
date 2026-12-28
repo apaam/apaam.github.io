@@ -1,9 +1,10 @@
 ---
+hide_table_of_contents: true
 ---
 
-# Competition Guidance
+# Team competitions
 
-Records and achievements of students participating in academic competitions under my supervision.
+Explore past teams’ ideas, working models and competition results.
 
 ---
 

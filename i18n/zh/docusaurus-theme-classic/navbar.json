@@ -20,15 +20,15 @@
     "description": "Navbar item with label nav.publications"
   },
   "item.label.nav.teaching": {
-    "message": "教学",
+    "message": "学习",
     "description": "Navbar item with label nav.teaching"
-  },
-  "item.label.nav.blog": {
-    "message": "博客",
-    "description": "Navbar item with label nav.blog"
   },
   "item.label.nav.about": {
     "message": "关于",
     "description": "Navbar item with label nav.about"
+  },
+  "item.label.nav.life": {
+    "message": "小组生活",
+    "description": "Group journal"
   }
 }

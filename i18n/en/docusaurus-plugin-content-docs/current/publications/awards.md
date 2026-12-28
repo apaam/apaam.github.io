@@ -6,7 +6,7 @@ sidebar_position: 5
 
 ## Research Awards
 
-| Year | Award | Class | My rank |
+| Year | Award | Class | Member rank (Z. Lai) |
 |------|-------|-------|---------|
 | 2026 | Guangdong Civil Engineering & Architecture Society Science and Technology Award (intelligent sensing and multiphysics simulation for transport infrastructure) | Second prize | 1 / 10 |
 | 2025 | China Patent Award (deep-rock zonal fracturing monitoring device and method) | Silver | Inventor 4 / 6 |
@@ -17,7 +17,7 @@ sidebar_position: 5
 
 ## Teaching Achievements
 
-| Year | Achievement | Award | Class | My rank |
+| Year | Achievement | Award | Class | Member rank (Z. Lai) |
 |------|------------|-------|-------|---------|
 | 2025 | Engineering-graphics courses cultivating innovation in a comprehensive university | Guangdong Higher Education Teaching Achievement Award | First prize | 7 / 10 |
 | 2023 | Ideology-led, industry-education-integrated engineering-graphics teaching model | SYSU 11th Undergraduate Teaching Achievement Award | Grand prize | 8 / 9 |

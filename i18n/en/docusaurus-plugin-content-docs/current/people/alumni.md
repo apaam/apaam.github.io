@@ -1,10 +1,13 @@
 ---
 sidebar_position: 3
+hide_table_of_contents: true
 ---
 
 # Alumni
 
-Thank you for the work and dedication each of you contributed during your time with the group. Those years marked an important stage in your own academic development, and the work you did remains part of the group's shared body of research. Wishing you every success in the next stage of your journey — we hope you will stay in touch and continue to follow the group's growth.
+Behind every thesis is a stretch of time we spent figuring things out together. We’d love to hear where life has taken you. Come by when you’re in town.
+
+[Read our farewell to the class of 2026](/blog/congratulations-2026-graduates)
 
 ---
 

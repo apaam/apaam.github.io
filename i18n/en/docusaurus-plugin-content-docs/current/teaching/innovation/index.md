@@ -1,60 +1,14 @@
 ---
+hide_table_of_contents: true
 ---
 
-# Undergraduate Innovation & Entrepreneurship Training
+# Undergraduate research projects
 
-Supervising national/provincial/university-level innovation training projects for undergraduate students.
+Students lead these projects, from measuring how grains settle to modelling evacuation. Explore the questions, teams and methods behind each project. The illustrations are conceptual.
 
-## Ongoing Projects
+- [![](/img/innovation/2026-underground-evacuation.webp) 2026 · Ongoing · Digital Simulation Platform for Emergency Evacuation in Underground Large Spaces](./innovation-2026-underground-evacuation) Daxuan Gong uses a 3D model to explore how the layout of an underground space affects evacuation.
+- [![](/img/innovation/2025-scientific-visualization.webp) 2025 · Scientific Computing Visualization and Photorealistic Rendering Based on Graphics Engine](./innovation-2025-scientific-visualization) Zefeng Zheng, Daxuan Gong, Luoyun Zhang, Zhuoneng Zhong and Xinsheng Zhu explore ray tracing for visualizing scientific data.
+- [![](/img/innovation/2024-coral-sand.webp) 2024 · Drag Force Model and Numerical Simulation of Coral Sand in Water Flow](./innovation-2024-coral-sand-drag) Haoqin Zhang and Mingjing Liu compare the settling of coral sand with that of regular grains.
+- [![](/img/innovation/2023-calcareous-sand.webp) 2023 · Numerical and Experimental Study on Drag Force of Calcareous Sand in South China Sea](./innovation-2023-calcareous-sand) Mingjing Liu coupled OpenFOAM with NetDEM and tested the predictions of drag on a grain against laboratory measurements.
 
-### 2026
-
-#### [Digital Simulation Platform for Emergency Evacuation in Underground Large Spaces](./innovation-2026-underground-evacuation)
-
-- **Level**: University Level
-- **Principal Investigator**: Gong Daxuan (24345015)
-- **Advisor**: Lai Zhengshou
-- **Duration**: Jan 2026 - Dec 2026
-- **Description**: Development of a physics engine-based digital simulation system for disaster evacuation in large underground spaces. The project integrates real 3D underground structural models with physics simulation and intelligent agent behavior modeling to evaluate evacuation capabilities.
-
----
-
-## Completed Projects
-
-### 2025
-
-#### [Scientific Computing Visualization and Photorealistic Rendering Based on Graphics Engine](./innovation-2025-scientific-visualization)
-
-- **Level**: University Level
-- **Project Members**: Zheng Zefeng, Gong Daxuan, Zhang Luoyun, Zhong Zhuoneng, Zhu Xinsheng
-- **Advisor**: Lai Zhengshou
-- **Description**: Addressing the high barrier of entry and low rendering quality of existing scientific visualization software by developing a ray tracing-based renderer with GPU acceleration to lower the threshold for scientific computing visualization.
-
----
-
-### 2024
-
-#### [Drag Force Model and Numerical Simulation of Coral Sand in Water Flow](./innovation-2024-coral-sand-drag)
-
-- **Level**: University Level
-- **Project Members**: Zhang Haoqin, Liu Mingjing
-- **Advisors**: Lai Zhengshou, Huang Linchong
-- **Description**: Research on drag force models for coral sand particles in water flow based on CFD-DEM fluid-structure coupling theory. Numerical simulation and experimental comparison of regular and coral sand particle sedimentation, analyzing the correlation between particle geometric characteristic parameters and settling behavior.
-
----
-
-### 2023
-
-#### [Numerical and Experimental Study on Drag Force of Calcareous Sand in South China Sea](./innovation-2023-calcareous-sand)
-
-- **Level**: University Level
-- **Principal Investigator**: Liu Mingjing
-- **Advisors**: Lai Zhengshou, Huang Linchong
-- **Description**: Integration of OpenFOAM and NetDEM to form a CFD-DEM coupling system. Design and implementation of indoor physical experiments and numerical simulations of drag force on granular materials in flow fields, validating the correctness and effectiveness of CFD-DEM.
-- **Outcomes**:
-  - 2 software copyrights approved
-  - Award in International Rock Mechanics and Engineering Numerical Simulation Competition
-
----
-
-*For more information or to apply, please contact the advisor.*
+[Discuss a project or ask about joining](/docs/about#hello)

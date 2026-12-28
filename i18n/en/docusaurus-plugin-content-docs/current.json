@@ -11,8 +11,8 @@
     "message": "Innovation Projects",
     "description": "The label for category '大创项目' in sidebar 'teachingSidebar'"
   },
-  "sidebar.teachingSidebar.category.竞赛指导": {
-    "message": "Competition Guidance",
-    "description": "The label for category '竞赛指导' in sidebar 'teachingSidebar'"
+  "sidebar.teachingSidebar.category.团队竞赛": {
+    "message": "Team competitions",
+    "description": "The label for category '团队竞赛' in sidebar 'teachingSidebar'"
   }
 }

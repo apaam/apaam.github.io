@@ -1,0 +1,138 @@
+import {useState} from 'react';
+import Link from '@docusaurus/Link';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import s from './Community.module.css';
+
+type Pair = [string, string];
+export function useCopy() {
+  const {i18n} = useDocusaurusContext();
+  return (zh: string, en: string) => i18n.currentLocale === 'zh' ? zh : en;
+}
+
+const marks = {
+  pile: 'M14 4v16m5-16v16M4 11q3 3 7 0m11 0q3 3 7 0M3 22q4-4 8 0t10 0t8 0M5 27h22',
+  sand: 'M4 24l6-10 6 8 5-12 7 14zM4 27h24M11 8a3 3 0 1 0-6 0 3 3 0 1 0 6 0z',
+  rain: 'M12 4C9 9 5 13 5 17a7 7 0 0 0 14 0c0-4-4-8-7-13zM9 17q0 3 3 3m10 1 4-9m-6 15h6m-21 0h9',
+  flow: 'M4 16q6-5 12 0t12 0M4 23q6-5 12 0t12 0M17 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM23 11h.5M12 27h.5',
+  wind: 'M15 16l-1 12h4l-1-12m2-3a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM16 10V2m-3 13-8 5m14-5 8 5M5 28h22',
+  sea: 'M4 17q3 3 6 0t6 0t6 0t6 0M4 24q3 3 6 0t6 0t6 0t6 0M9 12a7 7 0 0 1 14 0M16 2V1M6 7 4 6m22 1 2-1',
+  tunnel: 'M3 26v-9a13 13 0 0 1 26 0v9H3zm5 0v-9a8 8 0 0 1 16 0v9M16 4v5M7 8l3 3m15-3-3 3M14 26l1-6m3 6-1-6',
+  travel: 'M3 13 29 4l-8 24-7-10-11-5zm11 5L29 4M8 22l-4 4m8-1-3 4',
+};
+
+const people: {name: Pair; field: Pair; icon: keyof typeof marks; href: string}[] = [
+  {name: ['陈建营','Jianying Chen'], field: ['海洋桩基冲刷','Scour around offshore piles'], icon: 'pile', href: 'current/#chen'},
+  {name: ['赖正首','Zhengshou Lai'], field: ['计算力学与颗粒材料','Computational mechanics'], icon: 'sand', href: '#lai'},
+  {name: ['林科晓','Kexiao Lin'], field: ['路面湿滑识别与预警','Slippery road detection'], icon: 'rain', href: 'current/#lin'},
+  {name: ['刘明靖','Mingjing Liu'], field: ['固液气三相流','Three-phase flow'], icon: 'flow', href: 'current/#liu-m'},
+  {name: ['刘晔','Ye Liu'], field: ['隧道工程与大模型','AI for tunnel engineering'], icon: 'tunnel', href: 'current/#liu-y'},
+  {name: ['卢昱州','Yuzhou Lu'], field: ['海上风机结构分析项目','Offshore turbine project'], icon: 'wind', href: 'current/#lu'},
+  {name: ['赛尔吉德','Saierjide'], field: ['海洋岩土工程','Marine geotechnics'], icon: 'sea', href: 'current/#saierjide'},
+];
+
+export function People() {
+  const t = useCopy();
+  const group = [...people, {
+    name: ['毕业的伙伴','Alumni'] as Pair, field: ['论文与近况','Theses and next steps'] as Pair,
+    icon: 'travel' as const, href: 'alumni',
+  }];
+  return (
+    <div className={s.people}>
+      {group.map(person => (
+        <Link key={person.icon} to={'/docs/people/' + person.href} className={s.person}>
+          <svg viewBox="0 0 32 32" width="40" height="40" aria-hidden="true">
+            <path d={marks[person.icon]} fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" strokeLinecap="round"/>
+          </svg>
+          <span><strong>{t(...person.name)}</strong><small>{t(...person.field)}</small></span>
+        </Link>
+      ))}
+    </div>
+  );
+}
+
+const categories = {
+  together: ['相聚与告别', 'Milestones'],
+  making: ['一起动手', 'Projects'],
+  sharing: ['分享与交流', 'Conversations'],
+} satisfies Record<string, Pair>;
+
+type Story = {
+  slug: string;
+  title: Pair;
+  text: Pair;
+  date: string;
+  topic: keyof typeof categories;
+  image: string;
+  featured?: boolean;
+};
+
+// Curated introductions to published posts. A date is the post month.
+const journal: Story[] = [
+  {
+    slug: 'agent-develop-competition', date: '2026.12', topic: 'sharing',
+    title: ['把科研里的难题带上答辩台', 'From a research question to a demo'],
+    text: ['李旭东、陆雯和宋佳乐把文献研读、岩土建模中的问题带到比赛现场，展示他们一起做的 GeoSim Agent。','Xudong Li, Wen Lu and Jiale Song presented GeoSim Agent, their experiment in using AI to help with literature reviews and geotechnical modelling.'],
+    image: 'blog/2026-agent-competition-defense.jpg',
+  },
+  {
+    slug: 'congratulations-2026-graduates', date: '2026.06', topic: 'together',
+    title: ['毕业了，常回来坐坐', 'A summer send-off'],
+    text: ['浩泳、子琦、皓钦，毕业快乐！下次见面，除了研究进展，也想听听你们在新地方过得怎么样。','Congratulations, Haoyong, Ziqi and Haoqin! When you visit, tell us about your new lives as well as your research.'],
+    image: 'community/farewell.svg', featured: true,
+  },
+  {
+    slug: 'structural-design-competition-first-prize', date: '2026.04', topic: 'making',
+    title: ['一辆只有 121.4 克的竹车', 'A bamboo cart weighing 121.4 g'],
+    text: ['何俊秀、蒋奕涵和龚达宣用竹片搭了一辆小车。装上玻璃颗粒后，它还得爬坡、转弯、过减速带。','Three students built a cart from strips of bamboo. Loaded with glass beads, it had to tackle slopes, bends and speed bumps.'],
+    image: 'blog/2026-structural-design-weighing.jpg', featured: true,
+  },
+  {
+    slug: 'jiaoling-high-school-outreach', date: '2026.04', topic: 'sharing',
+    title: ['在蕉岭中学，聊聊怎么选专业', 'Choosing a subject to study'],
+    text: ['从智能建造聊到未来的选择。高中生关心的问题，也让我们有机会说说，学土木工程究竟可以做些什么。','At Jiaoling High School, a conversation about smart construction grew into a discussion of degrees and the paths they might open.'],
+    image: 'community/classroom.svg', featured: true,
+  },
+  {
+    slug: 'sam-cae-competition-excellence-award', date: '2026.04', topic: 'making',
+    title: ['三个人，两套软件，一台风机', 'One turbine, two ways to model it'],
+    text: ['卢昱州、刘明靖和陈建营组队，用两套软件计算同一台海上风机的变形与振动，再把结果放在一起比较。','Yuzhou Lu, Mingjing Liu and Jianying Chen compared how two programs predicted the deformation and vibration of the same offshore turbine.'],
+    image: 'blog/2026-sam-cae-geometry.webp',
+  },
+  {
+    slug: 'digital-pool-competition-second-prize', date: '2025.09', topic: 'making',
+    title: ['在电脑里搭一座水池', 'Building a digital test tank'],
+    text: ['刘明靖、张皓钦和张骉组成了一支数值模拟小队。跟着他们看看，船行驶时，周围的水和颗粒会怎样运动。','What happens to water and particles as a ship passes? Three teammates set out to model the flow in a virtual tank.'],
+    image: 'blog/2025-digital-pool-simulation.jpg',
+  },
+];
+
+export function Journal({featured = false}: {featured?: boolean}) {
+  const t = useCopy();
+  const [topic,setTopic] = useState<Story['topic'] | 'all'>('all');
+  const stories = featured ? journal.filter(item => item.featured)
+    : journal.filter(item => topic === 'all' || topic === item.topic);
+  const options = ['all', ...Object.keys(categories)] as (Story['topic'] | 'all')[];
+  return <>
+    {!featured && (
+      <div className={s.filters} role="group" aria-label={t('选择手记主题','Filter stories')}>
+        {options.map(option => (
+          <button key={option} type="button" aria-pressed={topic === option} onClick={() => setTopic(option)}>
+            {option === 'all' ? t('全部','All') : t(...categories[option])}
+          </button>
+        ))}
+      </div>
+    )}
+    <div className={s.stories} aria-live="polite">
+      {stories.map(story => (
+        <Link key={story.slug} to={'/blog/' + story.slug} className={s.story}>
+          <div className={s.frame}>
+            <img src={'/img/' + story.image} alt="" loading="lazy" width="640" height="360"/>
+          </div>
+          <div className={s.meta}>{t(...categories[story.topic])}<span>{story.date}</span></div>
+          <h3>{t(...story.title)}</h3>
+          <p>{t(...story.text)}</p>
+        </Link>
+      ))}
+    </div>
+  </>;
+}

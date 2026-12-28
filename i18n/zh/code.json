@@ -4,7 +4,7 @@
     "description": "The homepage title"
   },
   "homepage.description": {
-    "message": "APAAM 课题组研究颗粒材料、计算岩土力学与多尺度数值模拟。了解团队成员、研究方向、学术成果与教学活动。",
+    "message": "认识 APAAM 的研究伙伴，了解我们如何研究颗粒与土体，一起学习、做项目，记录相聚与毕业。",
     "description": "The homepage description"
   },
   "homepage.labName": {
@@ -20,7 +20,7 @@
     "message": "关于我们"
   },
   "homepage.intro": {
-    "message": "颗粒的形状和排列如何影响土体变形？孔隙中的水流如何改变边坡的稳定性？APAAM 课题组从这些问题出发，研究颗粒间的相互作用，开发多尺度模拟方法，评估基础设施在不同工况下的表现。"
+    "message": "我们研究砂粒和水怎样相互作用，又怎样改变土体的力学性质。在这里，每个人都可以追着自己的问题往下走。遇到一张难懂的图，或是一次意外的实验结果，就坐下来一起琢磨。"
   },
   "homepage.scopeHeading": {
     "message": "课题组简介"
