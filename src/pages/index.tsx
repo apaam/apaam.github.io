@@ -10,7 +10,7 @@ const areas = ['machine-learning', 'algorithms', 'multiphase', 'random-field'];
 export default function Home(): ReactNode {
   const t = useCopy();
   const name = translate({id:'homepage.labName',message:'应用过程分析与模拟课题组'});
-  const intro = translate({id:'homepage.intro',message:'我们研究颗粒与流体如何相互作用、改变土体的力学性质：分析其背后的机理，建立从微观颗粒接触到宏观工程响应的模拟方法，面向岩土与海岸工程的实际问题。'});
+  const intro = translate({id:'homepage.intro',message:'变形、流动、破坏——自然界与工程系统中许多过程难以直接观测。我们用理论分析、数值模拟与数据方法揭示其机理、预测其演化，为科学与工程问题提供定量的答案。'});
   const study = [
     ['engineering-drawing', 'courses', t('课程资料', 'Courses'), t('工程制图、线性代数与计算力学的课程内容和学习目标。','Start with drawing or linear algebra and work towards computational mechanics.')],
     ['discrete-media-methods', 'innovation', t('本科生科研','Student research'), t('从珊瑚砂的沉降实验到地下空间的疏散模拟。','See how students studied the drag on a single grain of coral sand.')],
@@ -18,7 +18,7 @@ export default function Home(): ReactNode {
   ];
 
   return (
-    <Layout title={name} description={translate({id:'homepage.description',message:'应用过程分析与模拟（APAAM）课题组：颗粒材料与多相介质力学的机理分析、数值模拟与工程应用，以及课题组成员、课程与学生项目。'})}>
+    <Layout title={name} description={translate({id:'homepage.description',message:'应用过程分析与模拟（APAAM）课题组：用理论分析、数值模拟与数据方法研究物质与系统的演化过程，以及课题组成员、课程与学生项目。'})}>
       <main className={s.main}>
         <header className={s.hero}>
           <div className={s.wrap}>

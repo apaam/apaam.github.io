@@ -1,10 +1,12 @@
 ---
-description: The Applied Process Analysis and Modeling Group (APAAM) studies computational geomechanics and multiscale simulation.
+description: "The Applied Process Analysis and Modeling Group (APAAM): theoretical analysis, numerical simulation and data-driven methods for how materials and systems evolve."
 ---
 
 # About APAAM
 
 ## Research and learning
+
+Applied process analysis and modelling: we study how materials and systems evolve — from mechanistic analysis at the micro scale to predictive simulation at the macro scale, connecting fundamental methods to real problems.
 
 We use discrete elements to model grain contacts and finite elements and material points to study deformation. Fluid simulations help us examine how seepage affects soil. We also use random fields to describe how material properties vary across a site and assess how that variation affects our predictions.
 

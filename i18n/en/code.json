@@ -4,7 +4,7 @@
     "description": "The homepage title"
   },
   "homepage.description": {
-    "message": "Applied Process Analysis and Modeling (APAAM): mechanistic analysis, numerical simulation and engineering applications of granular and multiphase media, plus our people, courses and student projects.",
+    "message": "Applied Process Analysis and Modeling (APAAM): theoretical analysis, numerical simulation and data-driven methods for how materials and systems evolve — plus our people, courses and student projects.",
     "description": "The homepage description"
   },
   "homepage.labName": {
@@ -20,7 +20,7 @@
     "message": "About Us"
   },
   "homepage.intro": {
-    "message": "We study how grains and fluids interact and reshape the mechanical behavior of soils: analyzing the underlying mechanisms, building simulation methods from grain-scale contacts to engineering-scale responses, and tackling real problems in geotechnical and coastal engineering."
+    "message": "Deformation, flow, failure — many processes in nature and engineered systems resist direct observation. We combine theoretical analysis, numerical simulation and data-driven methods to reveal their mechanisms and predict their evolution, delivering quantitative answers to questions in science and engineering."
   },
   "homepage.scopeHeading": {
     "message": "About the group"
