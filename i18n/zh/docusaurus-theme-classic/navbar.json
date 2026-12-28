@@ -28,7 +28,7 @@
     "description": "Navbar item with label nav.about"
   },
   "item.label.nav.life": {
-    "message": "小组生活",
+    "message": "生活",
     "description": "Group journal"
   }
 }
