@@ -4,7 +4,7 @@
     "description": "The homepage title"
   },
   "homepage.description": {
-    "message": "认识 APAAM 的研究伙伴，了解我们如何研究颗粒与土体，一起学习、做项目，记录相聚与毕业。",
+    "message": "应用过程分析与模拟（APAAM）课题组：颗粒材料与多相介质力学的机理分析、数值模拟与工程应用，以及课题组成员、课程与学生项目。",
     "description": "The homepage description"
   },
   "homepage.labName": {
@@ -20,7 +20,7 @@
     "message": "关于我们"
   },
   "homepage.intro": {
-    "message": "我们研究砂粒和水怎样相互作用，又怎样改变土体的力学性质。在这里，每个人都可以追着自己的问题往下走。遇到一张难懂的图，或是一次意外的实验结果，就坐下来一起琢磨。"
+    "message": "我们研究颗粒与流体如何相互作用、改变土体的力学性质：分析其背后的机理，建立从微观颗粒接触到宏观工程响应的模拟方法，面向岩土与海岸工程的实际问题。"
   },
   "homepage.scopeHeading": {
     "message": "课题组简介"

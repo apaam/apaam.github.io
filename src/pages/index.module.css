@@ -133,11 +133,11 @@
   grid-template-columns: minmax(0,1fr) minmax(21rem,36%);
   align-items:center;
   gap:clamp(2rem,6vw,6rem);
-  margin-bottom:3rem;
+  padding-block:2rem;
 }
 .postcard {
   position:relative;
-  background:var(--paper);
+  background:var(--ifm-background-color);
   border:1px solid var(--line);
   border-radius:.45rem;
   padding:1.4rem 1.6rem;
@@ -148,6 +148,6 @@
 .postcard p {font-size:.9rem;margin:.4rem 2.5rem .6rem 0;color:var(--quiet);}
 .postcard a {display:flex;justify-content:space-between;padding:.48rem 0;font-size:.94rem;border-top:1px solid var(--line);color:var(--pine);}
 @media(max-width:760px) {
-  .journalHeader {grid-template-columns:1fr;gap:1.5rem;margin-bottom:2rem;}
+  .journalHeader {grid-template-columns:1fr;gap:1.5rem;}
   .postcard {padding:1.1rem;}
 }

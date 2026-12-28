@@ -1,13 +1,12 @@
 ---
+description: 历届毕业生的学位论文和毕业去向。欢迎校友来信更新近况。
 sidebar_position: 3
 hide_table_of_contents: true
 ---
 
-# 已毕业学生
+# 毕业生
 
-每篇论文背后，都有一段一起摸索的日子。毕业后去了哪里，又在忙些什么？欢迎写信告诉我们。下次路过，回来坐坐。
-
-[读一读给 2026 届伙伴的毕业祝福](/blog/congratulations-2026-graduates)
+[2026 届毕业生与论文](/blog/congratulations-2026-graduates)
 
 ---
 

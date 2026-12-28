@@ -12,9 +12,7 @@
 
 ## Background and Significance
 
-Scientific computing visualization is an important bridge connecting numerical simulation with engineering applications. Current mainstream visualization software (such as ParaView), while powerful, has two major pain points: high learning curves requiring mastery of complex node editors, and limited rendering quality based on rasterization techniques that struggle to present realistic material lighting effects.
-
-With the maturation of GPU ray tracing technology, game-level rendering quality can now be applied in scientific visualization. This project aims to develop a ray tracing-based scientific computing visualization tool to lower the barrier to visualization and enhance rendering realism, providing researchers with more intuitive and aesthetically pleasing presentation tools.
+Depth, shadows and material cues help readers distinguish individual grains in a simulation. This project explores GPU ray tracing to render those details with fewer manual steps.
 
 ![Ray-traced scientific computing visualization rendering](/img/innovation/2025-scientific-visualization.webp)
 

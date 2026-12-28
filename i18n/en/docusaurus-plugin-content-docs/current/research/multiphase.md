@@ -1,18 +1,10 @@
 # Multiscale Fluid-Structure Coupling and Multiphase Flow Simulation
 
-**Scientific and Technological Question**: For gas-liquid-solid three-phase systems involving phase change and fragmentation, how to develop cross-scale coupling algorithms to uniformly characterize particle-fluid interactions and flow instability mechanisms?
-
----
+How can one model capture coarse grains, fine particles and bubbles moving through water?
 
 ## Research Background
 
-Fluid-structure coupling systems are ubiquitous in natural and engineering environments (erosion, sediment transport, filtration, etc.). Existing CFD-DEM methods are mainly divided into **resolved** and **unresolved** approaches, each with limitations:
-
-- Resolved methods have high computational costs and are difficult to apply to large-scale systems
-- Unresolved methods rely on empirical closure models and struggle to capture particle shape effects
-- Lack of hybrid frameworks that can uniformly handle different scales (coarse and fine particles coexisting)
-
----
+Resolving flow around every grain captures shape effects at a high computational cost. Drag formulas are faster but can miss local flow features. We choose a method according to grain size relative to the fluid grid, then study how phase changes and grain breakage affect flow.
 
 ![Multiscale Fluid-Structure Coupling and Multiphase Flow Simulation](/img/research/multiphase.webp)
 
@@ -22,7 +14,7 @@ Fluid-structure coupling systems are ubiquitous in natural and engineering envir
 
 ### 1. Hybrid Resolved-Unresolved CFD-DEM Framework
 
-We innovatively propose an **adaptive three-scale coupling strategy** that automatically selects computational schemes based on the ratio of particle size to mesh size:
+We use an **adaptive three-scale coupling strategy** that automatically selects computational schemes based on the ratio of particle size to mesh size:
 
 | Scheme | Size Ratio Condition | Application Scenario |
 |:---|:---|:---|

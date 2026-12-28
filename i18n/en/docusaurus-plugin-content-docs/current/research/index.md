@@ -1,11 +1,8 @@
 ---
+description: We analyze how grain shape, contact and pore-water flow govern soil deformation and structural stability, and build simulation methods from grain-scale contacts to engineering-scale responses.
 ---
 
 # Research Overview
-
-Our research in **computational geomechanics** asks how grain shape, contact forces and pore-scale flow influence the behavior of soil. We reconstruct grains from images, calculate contact forces with the discrete element method and couple particle motion with fluid flow.
-
-To apply these models to infrastructure, we also study site variability. We use random fields to describe spatial variations in soil properties and assess how limited site data affect the uncertainty of engineering predictions.
 
 ## Research Directions
 
@@ -17,6 +14,8 @@ To apply these models to infrastructure, we also study site variability. We use 
   Hybrid resolved-unresolved CFD-DEM framework, phase change-fracture coupling, multiphase flow instability
 - [![](/img/research/preview/random-field.webp) **Random Field Modeling and Geotechnical Reliability**](random-field)
   Intelligent investigation optimization, rotated anisotropy, energy evolution failure criterion
+
+We use random fields to describe how soil properties vary from place to place and assess uncertainty when site measurements are sparse.
 
 ## Software Platform
 

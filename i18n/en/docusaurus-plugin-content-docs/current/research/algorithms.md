@@ -1,14 +1,10 @@
 # Irregular Particle DEM Methods and Intelligent Computing
 
-**Scientific and Technological Question**: How to establish a universal discrete element method that effectively characterizes real irregular particle morphology while balancing accuracy, stability, and efficiency?
-
----
+Where do two irregular grains touch, and how much force do they exert on one another?
 
 ## Research Background
 
-Addressing the core bottleneck of "difficult morphology characterization, low computational efficiency, and weak engineering applicability" in DEM simulation of irregular granular materials, this direction focuses on fundamental algorithm innovation through breakthroughs in "digital characterization, contact theory reconstruction, and intelligent acceleration" to establish a high-precision and efficient computing system for irregular particles.
-
----
+Approximating grains as spheres simplifies a simulation but loses corners and surface detail. We represent each surface with a signed distance field and study how to preserve that detail while reducing the cost of contact detection at each step.
 
 ![Irregular Particle DEM Methods and Intelligent Computing](/img/research/algorithms.webp)
 
@@ -36,25 +32,25 @@ Traditional DEM particle models and computational methods face challenges of sin
 - **Coarse-Fine Particle Contact Algorithm**: Fine particles adopt point-sphere approximation while coarse particles maintain complete SDF geometric description, significantly reducing computational complexity of polydisperse systems
 
 
-### 3. Machine Learning-Enabled Contact Solution Acceleration
+### 3. Faster contact detection with machine learning
 
-Traditional contact detection algorithms have computational complexity that grows exponentially with particle number, severely constraining engineering-scale simulation. This research achieves breakthroughs through machine learning methods:
+Contact detection can take up much of the runtime in a large simulation. We use geometry to predict contact states and assess how prediction errors affect the results.
 
 - **Contact State Prediction Network (NetDEM)**: Constructed geometry descriptor-driven contact state prediction network, achieving significant reduction in contact detection time
-- **Large-Scale Computational Efficiency Improvement**: Million-particle system computational efficiency significantly improved
+- **Large systems**: Evaluated solver performance on systems containing a million particles
 - **Error Control Strategy**: Revealed error propagation patterns in static/dynamic scenarios, proposed contact state-energy dissipation coupled correction strategy
 
 
 ### 4. Software Platform Development
 
-Developed **NetDEM**, a general-purpose discrete element computing software with fully independent intellectual property rights, supporting OpenMP and MPI hybrid parallel computing, adapted for deployment on national supercomputing platforms (Tianhe).
+Our discrete element software **NetDEM** supports hybrid OpenMP and MPI parallelism and has been adapted for the Tianhe supercomputing platform.
 
 
 ---
 
 ## Research Significance
 
-Provides core technical support for microscopic mechanism research of complex mechanical responses of granular materials, breaking through computational efficiency bottlenecks of traditional numerical methods. The developed NetDEM software has been applied by institutions including Idaho National Laboratory, Hong Kong University of Science and Technology, and National Defense Engineering Research Institute of Academy of Military Science.
+Comparing contact forces and trajectories across grain shapes helps us study how angularity influences packing and flow.
 
 ---
 

@@ -1,4 +1,5 @@
 ---
+description: 查阅课题组成员发表的论文、会议报告，以及软件、专利与其他研究成果。
 sidebar_position: 0
 hide_table_of_contents: true
 ---

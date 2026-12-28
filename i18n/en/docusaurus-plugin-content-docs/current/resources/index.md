@@ -1,5 +1,8 @@
+---
+description: Simulation software, scientific computing tools and further reading.
+---
 
-# Resources
+# Learning resources
 
 ## Software Tools
 
@@ -73,4 +76,3 @@
 - **deal.II**: C++ finite element library
 - **MFEM**: Modular finite element methods library
 - **PETSc**: Portable, Extensible Toolkit for Scientific Computation
-

@@ -8,7 +8,7 @@
 
 ## Course Description
 
-This course covers numerical simulation methods for discrete media (such as granular materials), with emphasis on the fundamental principles and implementation techniques of the Discrete Element Method (DEM), as well as coupling algorithms with other physical fields (fluid, thermal, etc.). The course also uses domestically developed DEM software and highlights the development of self-reliant computational methods and industrial software.
+The course starts with grain motion and contact, then covers the principles and implementation of the discrete element method (DEM). Students use locally developed DEM software to simulate grains and study how to couple their motion with fluid flow and heat transfer.
 
 ## Learning Objectives
 

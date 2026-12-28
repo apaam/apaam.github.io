@@ -4,7 +4,7 @@ hide_table_of_contents: true
 
 # Team competitions
 
-Explore past teams’ ideas, working models and competition results.
+Explore student teams’ designs, technical approaches and competition results.
 
 ---
 

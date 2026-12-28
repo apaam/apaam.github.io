@@ -1,10 +1,9 @@
 ---
+description: 课程覆盖工程制图、线性代数和计算力学。学生也通过科研项目和竞赛，练习设计实验、编写程序和检验模型。
 hide_table_of_contents: true
 ---
 
 # 学习与实践
-
-从一门课、一个小实验，或一支想组队的队伍开始。这里有课程资料，也有同学们从提出问题到做出作品的过程。
 
 ## 课程
 
@@ -13,9 +12,9 @@ hide_table_of_contents: true
 - [![](/img/courses/advanced-computational-mechanics.svg) 高等计算力学](./courses/advanced-computational-mechanics)
 - [![](/img/courses/discrete-media-methods.svg) 离散介质计算方法](./courses/discrete-media-methods)
 
-## 从课堂到动手
+## 学生项目
 
-- [做一个大创项目](./innovation) 形状不同的砂粒，在水里下沉得一样快吗？看看同学们怎样把实验和模拟放在一起比较。
-- [和伙伴组队参赛](./competitions) 一辆竹车能载多重？同一台风机，用两套软件会得到一样的结果吗？
+- [本科生科研](./innovation) 珊瑚砂和球形颗粒下沉得一样快吗？从一次沉降实验了解怎样用数据检验模型。
+- [团队竞赛](./competitions) 竹车能载多重？用不同软件算出的风机振动频率有多大差异？这里收录了往届队伍的设计与分析。
 
-想试一试？把你想弄明白的问题[写信告诉我们](/docs/about#hello)。
+[咨询课程与科研训练](/docs/about#hello)

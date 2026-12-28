@@ -4,7 +4,7 @@
     "description": "The homepage title"
   },
   "homepage.description": {
-    "message": "Meet the people of APAAM, explore our research on granular materials and soil, and share a few moments from student projects and group life.",
+    "message": "Applied Process Analysis and Modeling (APAAM): mechanistic analysis, numerical simulation and engineering applications of granular and multiphase media, plus our people, courses and student projects.",
     "description": "The homepage description"
   },
   "homepage.labName": {
@@ -20,7 +20,7 @@
     "message": "About Us"
   },
   "homepage.intro": {
-    "message": "We study how soil, grains and water interact. Each of us follows a different question. When a plot puzzles you or an experiment takes a surprising turn, pull up a chair and let’s work it out together."
+    "message": "We study how grains and fluids interact and reshape the mechanical behavior of soils: analyzing the underlying mechanisms, building simulation methods from grain-scale contacts to engineering-scale responses, and tackling real problems in geotechnical and coastal engineering."
   },
   "homepage.scopeHeading": {
     "message": "About the group"

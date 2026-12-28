@@ -1,13 +1,12 @@
 ---
+description: Browse past theses and see where our graduates went next. Alumni are welcome to send updates.
 sidebar_position: 3
 hide_table_of_contents: true
 ---
 
 # Alumni
 
-Behind every thesis is a stretch of time we spent figuring things out together. We’d love to hear where life has taken you. Come by when you’re in town.
-
-[Read our farewell to the class of 2026](/blog/congratulations-2026-graduates)
+[Meet the class of 2026](/blog/congratulations-2026-graduates)
 
 ---
 

@@ -13,6 +13,8 @@ import {
   BlogPostProvider,
   useBlogPost,
 } from '@docusaurus/plugin-content-blog/client';
+import SectionHeader from '@site/src/components/SectionHeader';
+import {useDateTimeFormat} from '@docusaurus/theme-common/internal';
 import BlogLayout from '@theme/BlogLayout';
 import BlogPostItem from '@theme/BlogPostItem';
 import BlogPostPaginator from '@theme/BlogPostPaginator';
@@ -27,8 +29,11 @@ function BlogPostRail({sidebar}) {
   const {metadata} = useBlogPost();
   const {i18n} = useDocusaurusContext();
   const zh = i18n.currentLocale === 'zh';
-  const {formattedDate, tags} = metadata;
-  const recent = (sidebar?.items ?? []).slice(0, 5);
+  const {date, tags} = metadata;
+  const formattedDate = new Date(date).toLocaleDateString(zh ? 'zh-CN' : 'en-US', {
+    timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric',
+  });
+  const recent = (sidebar?.items ?? []).filter(item => item.permalink !== metadata.permalink).slice(0, 3);
   return (
     <div className="blog-rail">
       <div className="blog-rail-block">
@@ -62,7 +67,19 @@ function BlogPostRail({sidebar}) {
 
 function BlogPostPageContent({sidebar, children}) {
   const {metadata, toc} = useBlogPost();
-  const {nextItem, prevItem, frontMatter} = metadata;
+  const {nextItem, prevItem, frontMatter, date, authors, title} = metadata;
+  const formatter = useDateTimeFormat({year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC'});
+  const cover = (
+    <SectionHeader id="blog/post" title={title} intro={
+      <span className="journal-byline">
+        <time dateTime={date}>{formatter.format(new Date(date))}</time>
+        {authors.map(({name, page, url}) => {
+          const href = page?.permalink || url;
+          return href ? <Link key={href} to={href}>{name}</Link> : <span key={name}>{name}</span>;
+        })}
+      </span>
+    }/>
+  );
   const {
     hide_table_of_contents: hideTableOfContents,
     toc_min_heading_level: tocMinHeadingLevel,
@@ -79,7 +96,7 @@ function BlogPostPageContent({sidebar, children}) {
       <BlogPostRail sidebar={sidebar} />
     );
   return (
-    <BlogLayout sidebar={sidebar} toc={tocEl}>
+    <BlogLayout sidebar={sidebar} toc={tocEl} cover={cover}>
       <ContentVisibility metadata={metadata} />
 
       <BlogPostItem>{children}</BlogPostItem>

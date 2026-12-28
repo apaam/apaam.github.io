@@ -1,14 +1,10 @@
 # Intelligent Characterization and Data-Driven Modeling of Granular Materials
 
-**Scientific and Technological Question**: How to utilize machine learning and advanced experimental techniques to achieve precise characterization of microstructures and intelligent prediction of macroscopic mechanical behavior of granular materials?
-
----
+How much can a CT scan tell us about grain shape and strength?
 
 ## Research Background
 
-Integrating **artificial intelligence** with **experimental geomechanics**, we are advancing granular material research from empirical description to data-driven quantitative prediction. This direction focuses on intelligent characterization, virtual generation, and mechanical performance prediction of particle morphology, providing high-quality data support and efficient analysis tools for computational geomechanics.
-
----
+We separate grains from pores in X-ray CT images and reconstruct their three-dimensional shapes. We then generate virtual specimens and compare the predicted stresses and deformation with laboratory measurements.
 
 ![Intelligent Characterization and Data-Driven Modeling of Granular Materials](/img/research/machine-learning.webp)
 
@@ -18,7 +14,6 @@ Integrating **artificial intelligence** with **experimental geomechanics**, we a
 
 ### 1. Deep Learning Image Reconstruction and Morphology Analysis
 
-**Technical Breakthroughs**:
 - **CNN-based 3D Image Segmentation**: Extracting particle morphology and pore structure from X-ray CT scans using convolutional neural networks and 3D image segmentation algorithms
 - **Sub-voxel Level Analysis**: Develop "machine learning image enhancement → level set segmentation" collaborative morphology reconstruction methodology, conquering sub-voxel level particle morphology analysis challenges
 - **Extreme Environment Particle Characterization**: Successfully applied to special granular material morphology digitalization including **Martian regolith simulant** and **deep-sea coral sand**
@@ -54,7 +49,7 @@ Integrating **artificial intelligence** with **experimental geomechanics**, we a
 
 ## Research Significance
 
-Expanding applications of machine learning in computational mechanics, advancing granular material research from "empirical trial-and-error" toward quantitative data-driven prediction.
+Virtual specimens let us change grain shape or pore structure separately and study how each affects deformation.
 
 ---
 

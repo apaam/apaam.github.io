@@ -12,9 +12,7 @@
 
 ## Background and Significance
 
-With accelerating urbanization, large underground spaces such as subway transfer stations, underground commercial streets, and civil defense projects are becoming increasingly common. These spaces have complex structures and limited accessibility, posing significant challenges for evacuation during disasters such as fires, floods, or collapses.
-
-Traditional evacuation simulation software is mostly based on 2D planar grids, which struggle to handle complex 3D scenarios and lack physical realism. This project responds to the national strategic needs for urban resilience and intelligent decision-making in the "15th Five-Year Plan," aiming to develop a physics engine-based 3D evacuation simulation platform to provide scientific support for underground space safety design and emergency management.
+Underground stations and shopping centers often have passages on several levels. If smoke or flooding blocks a passage, where do people change direction or gather? This project aims to model route choices in 3D and compare evacuation times and bottlenecks across layouts.
 
 ![3D simulation of emergency evacuation in underground space disasters](/img/innovation/2026-underground-evacuation.webp)
 

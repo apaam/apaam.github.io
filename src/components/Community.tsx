@@ -33,7 +33,7 @@ const people: {name: Pair; field: Pair; icon: keyof typeof marks; href: string}[
 export function People() {
   const t = useCopy();
   const group = [...people, {
-    name: ['毕业的伙伴','Alumni'] as Pair, field: ['论文与近况','Theses and next steps'] as Pair,
+    name: ['毕业生','Alumni'] as Pair, field: ['论文与近况','Theses and next steps'] as Pair,
     icon: 'travel' as const, href: 'alumni',
   }];
   return (
@@ -51,9 +51,9 @@ export function People() {
 }
 
 const categories = {
-  together: ['相聚与告别', 'Milestones'],
-  making: ['一起动手', 'Projects'],
-  sharing: ['分享与交流', 'Conversations'],
+  together: ['毕业', 'Graduation'],
+  making: ['项目实践', 'Projects'],
+  sharing: ['交流活动', 'Conversations'],
 } satisfies Record<string, Pair>;
 
 type Story = {
@@ -76,8 +76,8 @@ const journal: Story[] = [
   },
   {
     slug: 'congratulations-2026-graduates', date: '2026.06', topic: 'together',
-    title: ['毕业了，常回来坐坐', 'A summer send-off'],
-    text: ['浩泳、子琦、皓钦，毕业快乐！下次见面，除了研究进展，也想听听你们在新地方过得怎么样。','Congratulations, Haoyong, Ziqi and Haoqin! When you visit, tell us about your new lives as well as your research.'],
+    title: ['祝贺 2026 届同学毕业', 'Congratulations to the class of 2026'],
+    text: ['叶浩泳、郭子琦和张皓钦完成了各自的论文，研究砾石防砂、软黏土和柔性纤维绕流。祝三位毕业快乐！','Haoyong Ye, Ziqi Guo and Haoqin Zhang completed their theses on gravel filters, soft clay and flow around flexible fibers.'],
     image: 'community/farewell.svg', featured: true,
   },
   {
@@ -89,19 +89,19 @@ const journal: Story[] = [
   {
     slug: 'jiaoling-high-school-outreach', date: '2026.04', topic: 'sharing',
     title: ['在蕉岭中学，聊聊怎么选专业', 'Choosing a subject to study'],
-    text: ['从智能建造聊到未来的选择。高中生关心的问题，也让我们有机会说说，学土木工程究竟可以做些什么。','At Jiaoling High School, a conversation about smart construction grew into a discussion of degrees and the paths they might open.'],
+    text: ['智能建造学什么？学土木工程以后能做什么？这是蕉岭中学同学们在交流中关心的问题。','At Jiaoling High School, a conversation about smart construction grew into a discussion of degrees and the paths they might open.'],
     image: 'community/classroom.svg', featured: true,
   },
   {
     slug: 'sam-cae-competition-excellence-award', date: '2026.04', topic: 'making',
-    title: ['三个人，两套软件，一台风机', 'One turbine, two ways to model it'],
+    title: ['用两套软件分析同一台风机', 'One turbine, two ways to model it'],
     text: ['卢昱州、刘明靖和陈建营组队，用两套软件计算同一台海上风机的变形与振动，再把结果放在一起比较。','Yuzhou Lu, Mingjing Liu and Jianying Chen compared how two programs predicted the deformation and vibration of the same offshore turbine.'],
     image: 'blog/2026-sam-cae-geometry.webp',
   },
   {
     slug: 'digital-pool-competition-second-prize', date: '2025.09', topic: 'making',
     title: ['在电脑里搭一座水池', 'Building a digital test tank'],
-    text: ['刘明靖、张皓钦和张骉组成了一支数值模拟小队。跟着他们看看，船行驶时，周围的水和颗粒会怎样运动。','What happens to water and particles as a ship passes? Three teammates set out to model the flow in a virtual tank.'],
+    text: ['刘明靖、张皓钦和张骉组成了一支数值模拟小队。他们模拟了船舶航行时，周围水流与颗粒的运动。','What happens to water and particles as a ship passes? Three teammates set out to model the flow in a virtual tank.'],
     image: 'blog/2025-digital-pool-simulation.jpg',
   },
 ];
@@ -114,7 +114,7 @@ export function Journal({featured = false}: {featured?: boolean}) {
   const options = ['all', ...Object.keys(categories)] as (Story['topic'] | 'all')[];
   return <>
     {!featured && (
-      <div className={s.filters} role="group" aria-label={t('选择手记主题','Filter stories')}>
+      <div className={s.filters} role="group" aria-label={t('选择动态主题','Filter stories')}>
         {options.map(option => (
           <button key={option} type="button" aria-pressed={topic === option} onClick={() => setTopic(option)}>
             {option === 'all' ? t('全部','All') : t(...categories[option])}

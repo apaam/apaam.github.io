@@ -9,21 +9,21 @@ export default function Life() {
   const t = useCopy();
   const title = t('小组生活', 'Life at APAAM');
   const intro = t(
-    '一起搭过的模型，讲给学弟学妹的故事，毕业时没说完的话。这里收藏着大家一起度过的日子。',
-    'Models we built together, stories we shared with younger students and the things we meant to say before graduation.',
+    '课题组的日常记录，包括学生作品、交流活动和毕业近况。',
+    'Student projects, outreach and graduation news from APAAM.',
   );
   const letters = [
-    t('想记下的平常一天', 'An ordinary day I’ll remember'),
-    t('想谢谢的一位伙伴', 'Someone I’d like to thank'),
-    t('毕业后的第一封信', 'My first letter after graduation'),
+    t('日常见闻', 'Everyday life'),
+    t('学习与项目经验', 'Lessons from a project'),
+    t('毕业近况', 'Alumni news'),
   ];
   return (
     <Layout title={title} description={intro}>
       <main className={s.main}>
-        <div className={s.wrap}>
-          <header className={s.journalHeader}>
+        <div className={s.wash}>
+          <header className={s.wrap + ' ' + s.journalHeader}>
             <div>
-              <p className={s.kicker}>{t('APAAM 手记', 'Group journal')}</p>
+              <p className={s.kicker}>{t('APAAM', 'APAAM')}</p>
               <h1>{title}</h1>
               <p className={s.intro}>{intro}</p>
               <Link to="/blog">{t('全部文章与动态', 'All posts and news')} →</Link>
@@ -34,8 +34,8 @@ export default function Life() {
                 <path d="M15 8h31v36H15zM18 36l7-10 6 6 5-8 7 12H18zM1 22q6-4 12 0t12 0M1 17q6-4 12 0t12 0"/>
                 <circle cx="35" cy="17" r="4"/>
               </svg>
-              <h2>{t('寄一张明信片', 'Send a postcard')}</h2>
-              <p>{t('选个话题，写封邮件给课题组。', 'Pick a subject to email the group.')}</p>
+              <h2>{t('分享近况', 'Send an update')}</h2>
+              <p>{t('选择主题，用邮件投稿。', 'Pick a subject to email the group.')}</p>
               {letters.map(subject => (
                 <a key={subject} href={'mailto:' + address + '?subject=' + encodeURIComponent('APAAM · ' + subject)}>
                   {subject} <span aria-hidden="true">↗</span>
@@ -43,17 +43,19 @@ export default function Life() {
               ))}
             </aside>
           </header>
+        </div>
+        <div className={s.wrap}>
           <Journal/>
           <div className={s.invite}>
             <div>
-              <h2>{t('还有哪一刻，你想留下来？', 'What else would you like to remember?')}</h2>
+              <h2>{t('投稿说明', 'Contributing a story')}</h2>
               <p>{t(
-                '一段回忆、一张手稿或一张合影都好。来信时请注明哪些内容可以公开。分享照片前，请先征得出镜伙伴的同意。',
+                '欢迎成员和毕业生分享文字、手稿或照片。来信请注明可公开的内容，照片请先征得出镜者同意。',
                 'Send a memory, sketch or photo. Tell us what we may publish and ask everyone pictured for permission first.',
               )}</p>
               <a href={'mailto:' + address}>{address}</a>
             </div>
-            <Link className={s.more} to="/docs/people/alumni">{t('看看毕业的伙伴', 'Catch up with alumni')} →</Link>
+            <Link className={s.more} to="/docs/people/alumni">{t('毕业生去向', 'Alumni')} →</Link>
           </div>
         </div>
       </main>

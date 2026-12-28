@@ -13,9 +13,9 @@ In this departmental competition, undergraduate teams analyze loads, design and 
 
 ### Theme Introduction
 
-This year's competition drew inspiration from the **Lele cart** of the northern grasslands. With its iconic long shaft structure and distinctive creaking sound, the Lele cart epitomizes the migration and daily life of nomadic peoples, and its craftsmanship has been inscribed on the National Intangible Cultural Heritage list, perfectly embodying the structural philosophy of "mastering weight with lightness, achieving complexity through simplicity."
+The task drew on the traditional Lele cart of the northern grasslands. Teams used bamboo strips and rods to build a cart that a powered vehicle could tow over slopes, bends, speed bumps and a single-span bridge.
 
-Teams were required to design and fabricate a Lele cart model that could complete a cargo transportation task on a complex track — including **slopes, curves, speed bumps, and single-span bridges** — under the traction of a powered mini-car. The cargo consisted of glass-bead-filled fabric bags (500g each, with teams independently choosing 20–40 bags). The evaluation criteria included transportation time, task completion rate, and cost efficiency. Model materials were limited to bamboo (strips and rods), posing a comprehensive challenge to the teams' mechanical analysis, multi-objective optimization design, and on-site decision-making abilities.
+Each team chose between 20 and 40 bags of glass beads weighing 500 g each. A heavier load called for a stronger frame, but a heavier frame increased transport costs. Judges considered time, task completion and cost.
 
 ### Award-Winning Project
 

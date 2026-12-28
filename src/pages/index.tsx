@@ -10,15 +10,15 @@ const areas = ['machine-learning', 'algorithms', 'multiphase', 'random-field'];
 export default function Home(): ReactNode {
   const t = useCopy();
   const name = translate({id:'homepage.labName',message:'应用过程分析与模拟课题组'});
-  const intro = translate({id:'homepage.intro',message:'我们研究砂粒和水怎样相互作用，又怎样改变土体的力学性质。在这里，每个人都可以追着自己的问题往下走。遇到一张难懂的图，或是一次意外的实验结果，就坐下来一起琢磨。'});
+  const intro = translate({id:'homepage.intro',message:'我们研究颗粒与流体如何相互作用、改变土体的力学性质：分析其背后的机理，建立从微观颗粒接触到宏观工程响应的模拟方法，面向岩土与海岸工程的实际问题。'});
   const study = [
-    ['engineering-drawing', 'courses', t('随堂学一学', 'Find a course'), t('从工程制图、线性代数，到计算力学。','Start with drawing or linear algebra and work towards computational mechanics.')],
-    ['discrete-media-methods', 'innovation', t('试着做个小课题','Start a project'), t('看看同学们怎样研究一粒珊瑚砂在水里受到的阻力。','See how students studied the drag on a single grain of coral sand.')],
-    ['advanced-computational-mechanics', 'competitions', t('找伙伴一起参赛','Build as a team'), t('用竹片造车，在电脑里造水池，看看往届同学的作品。','Explore past teams’ bamboo carts, digital test tanks and more.')],
+    ['engineering-drawing', 'courses', t('课程资料', 'Courses'), t('工程制图、线性代数与计算力学的课程内容和学习目标。','Start with drawing or linear algebra and work towards computational mechanics.')],
+    ['discrete-media-methods', 'innovation', t('本科生科研','Student research'), t('从珊瑚砂的沉降实验到地下空间的疏散模拟。','See how students studied the drag on a single grain of coral sand.')],
+    ['advanced-computational-mechanics', 'competitions', t('团队竞赛','Team competitions'), t('学生团队的竹车模型、船舶仿真和风机结构分析。','Explore past teams’ bamboo carts, digital test tanks and more.')],
   ];
 
   return (
-    <Layout title={name} description={translate({id:'homepage.description',message:'认识 APAAM 的研究伙伴，了解我们如何研究颗粒与土体，一起学习、做项目，记录相聚与毕业。'})}>
+    <Layout title={name} description={translate({id:'homepage.description',message:'应用过程分析与模拟（APAAM）课题组：颗粒材料与多相介质力学的机理分析、数值模拟与工程应用，以及课题组成员、课程与学生项目。'})}>
       <main className={s.main}>
         <header className={s.hero}>
           <div className={s.wrap}>
@@ -31,25 +31,25 @@ export default function Home(): ReactNode {
               </span></h1>
               <p className={s.intro}>{intro}</p>
               <div className={s.actions}>
-                <Link className={s.button} to="/docs/people">{t('认识大家','Meet the group')} <span aria-hidden="true">→</span></Link>
+                <Link className={s.button} to="/docs/people">{t('认识成员','Meet the group')} <span aria-hidden="true">→</span></Link>
                 <Link className={s.more} to="/life">{t('小组生活','Life at APAAM')}</Link>
               </div>
             </div>
             <img className={s.art} src="/img/apaam-table.webp" width="1320" height="880" fetchPriority="high"
-              alt={t('插画：阳光下，几位伙伴围在桌边讨论手里的模型。','Illustration of researchers discussing a model around a sunlit table.')}/>
+              alt={t('插画：阳光下，几位研究者围在桌边讨论手里的模型。','Illustration of researchers discussing a model around a sunlit table.')}/>
           </div>
         </header>
         <section className={s.wrap}>
           <div className={s.heading}>
-            <h2>{t('在一起的日子','Moments together')}</h2>
-            <Link to="/life">{t('更多小组手记','More stories')} →</Link>
+            <h2>{t('课题组动态','Group highlights')}</h2>
+            <Link to="/life">{t('更多动态','More stories')} →</Link>
           </div>
           <Journal featured/>
         </section>
         <section className={s.wash}>
           <div className={s.wrap}>
             <div className={s.heading}>
-              <h2>{t('大家在研究什么？','What are we working on?')}</h2>
+              <h2>{t('成员与研究方向','People and interests')}</h2>
               <Link to="/docs/people">{t('成员介绍','Meet everyone')} →</Link>
             </div>
             <People/>
@@ -78,7 +78,7 @@ export default function Home(): ReactNode {
         <section className={s.learning}>
           <div className={s.wrap}>
             <div className={s.heading}>
-              <h2>{t('一起学点什么','Learn together')}</h2>
+              <h2>{t('课程与学生项目','Courses and student projects')}</h2>
               <Link to="/docs/teaching">{t('学习与实践','Learning')} →</Link>
             </div>
             <div className={s.study}>
@@ -94,10 +94,10 @@ export default function Home(): ReactNode {
         <section className={s.wrap}>
           <div className={s.invite}>
             <div>
-              <h2>{t('有个问题想一起琢磨？','What are you curious about?')}</h2>
-              <p>{t('一个观察、一段没跑通的代码，或者一个还没想好的选题，都可以是来信的开头。','An observation, a piece of code that won’t run, or the beginnings of a project all make good first lines for an email.')}</p>
+              <h2>{t('加入与合作','Join or collaborate')}</h2>
+              <p>{t('欢迎就科研训练、毕业设计或合作研究与我们联系。来信可以从你感兴趣的问题谈起。','Interested in a student project, thesis or research collaboration? Tell us about the question you’d like to explore.')}</p>
             </div>
-            <Link className={s.button} to="/docs/about#hello">{t('加入与交流','Get in touch')} →</Link>
+            <Link className={s.button} to="/docs/about#hello">{t('联系我们','Get in touch')} →</Link>
           </div>
         </section>
       </main>
