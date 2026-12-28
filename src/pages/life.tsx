@@ -7,7 +7,7 @@ const address = 'laizhengsh@mail.sysu.edu.cn';
 
 export default function Life() {
   const t = useCopy();
-  const title = t('小组生活', 'Life at APAAM');
+  const title = t('小组生活', 'Group life');
   const intro = t(
     '课题组的日常记录，包括学生作品、交流活动和毕业近况。',
     'Student projects, outreach and graduation news from APAAM.',

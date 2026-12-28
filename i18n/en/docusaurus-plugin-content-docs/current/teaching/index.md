@@ -3,7 +3,7 @@ description: Our courses cover drawing, linear algebra and computational mechani
 hide_table_of_contents: true
 ---
 
-# Courses and projects
+# Learning and practice
 
 ## Courses
 

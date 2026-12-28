@@ -12,7 +12,7 @@ We use discrete elements to model grain contacts and finite elements and materia
 
 Members can pursue their own questions and collaborate on shared projects. In one [offshore wind project](/blog/sam-cae-competition-excellence-award), three students compared how two programs predicted deformation and vibration in the same turbine.
 
-[People](/docs/people) · [Courses and projects](/docs/teaching) · [Group life](/life)
+[People](/docs/people) · [Learning and practice](/docs/teaching) · [Group life](/life)
 
 ## Research & Collaboration {#hello}
 

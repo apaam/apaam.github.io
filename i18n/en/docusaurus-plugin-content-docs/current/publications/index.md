@@ -4,7 +4,7 @@ sidebar_position: 0
 hide_table_of_contents: true
 ---
 
-# Research publications and outputs
+# Publications
 
 - [Journal Papers](./papers) Browse journal articles by year.
 - [Conferences](./conferences) Talks, research topics and conference records.

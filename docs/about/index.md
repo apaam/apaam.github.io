@@ -12,7 +12,7 @@ description: 应用过程分析与模拟课题组（APAAM）：用理论分析�
 
 成员可以独立探索感兴趣的问题，也可以与同学合作。例如，[海上风机项目](/blog/sam-cae-competition-excellence-award)由三名学生共同完成，他们用两套软件分析了同一台风机的变形与振动。
 
-[成员介绍](/docs/people) · [课程与学生项目](/docs/teaching) · [小组生活](/life)
+[成员介绍](/docs/people) · [学习与实践](/docs/teaching) · [小组生活](/life)
 
 ## 研究合作与交流 {#hello}
 

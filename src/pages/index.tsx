@@ -32,7 +32,7 @@ export default function Home(): ReactNode {
               <p className={s.intro}>{intro}</p>
               <div className={s.actions}>
                 <Link className={s.button} to="/docs/people">{t('认识成员','Meet the group')} <span aria-hidden="true">→</span></Link>
-                <Link className={s.more} to="/life">{t('小组生活','Life at APAAM')}</Link>
+                <Link className={s.more} to="/life">{t('小组生活','Group life')}</Link>
               </div>
             </div>
             <img className={s.art} src="/img/apaam-table.webp" width="1320" height="880" fetchPriority="high"
@@ -50,7 +50,7 @@ export default function Home(): ReactNode {
           <div className={s.wrap}>
             <div className={s.heading}>
               <h2>{t('成员与研究方向','People and interests')}</h2>
-              <Link to="/docs/people">{t('成员介绍','Meet everyone')} →</Link>
+              <Link to="/docs/people">{t('成员介绍','Meet the group')} →</Link>
             </div>
             <People/>
           </div>
