@@ -76,6 +76,30 @@ Team project · [Modelling an offshore wind turbine](/blog/sam-cae-competition-e
 
 </div>
 
+<div class="student-profile">
+
+### Daxuan Gong {#gong}
+
+Digital simulation of evacuation in underground large spaces.
+
+<small>2024 entry · Undergraduate advisor: Zhengshou Lai</small>
+
+Team projects · [Underground evacuation platform](/docs/teaching/innovation/innovation-2026-underground-evacuation) · [Structural design competition](/blog/structural-design-competition-first-prize)
+
+</div>
+
+<div class="student-profile">
+
+### Wen Lu {#lu-wen}
+
+Works on GeoSim Agent, exploring how AI can help with geotechnical literature and modelling.
+
+<small>2026 entry · Undergraduate advisor: Zhengshou Lai</small>
+
+Team project · [GeoSim Agent, third prize at the university agent competition](/blog/agent-develop-competition)
+
+</div>
+
 ---
 
 [Back to Group Members](./)

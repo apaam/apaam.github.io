@@ -76,6 +76,30 @@ sidebar_position: 2
 
 </div>
 
+<div class="student-profile">
+
+### 龚达宣 {#gong}
+
+地下大空间灾变应急疏散数字仿真。
+
+<small>2024级 · 本科生指导老师：赖正首</small>
+
+一起做过的项目 · [地下疏散仿真平台](/docs/teaching/innovation/innovation-2026-underground-evacuation) · [结构设计竞赛](/blog/structural-design-competition-first-prize)
+
+</div>
+
+<div class="student-profile">
+
+### 陆雯 {#lu-wen}
+
+参与 GeoSim Agent 智能体开发，探索 AI 在岩土文献研读与建模中的用法。
+
+<small>2026级 · 本科生指导老师：赖正首</small>
+
+一起做过的项目 · [GeoSim Agent 获校智能体开发竞赛三等奖](/blog/agent-develop-competition)
+
+</div>
+
 ---
 
 [返回课题组成员](./)

@@ -18,14 +18,18 @@ const marks = {
   sea: 'M4 17q3 3 6 0t6 0t6 0t6 0M4 24q3 3 6 0t6 0t6 0t6 0M9 12a7 7 0 0 1 14 0M16 2V1M6 7 4 6m22 1 2-1',
   tunnel: 'M3 26v-9a13 13 0 0 1 26 0v9H3zm5 0v-9a8 8 0 0 1 16 0v9M16 4v5M7 8l3 3m15-3-3 3M14 26l1-6m3 6-1-6',
   travel: 'M3 13 29 4l-8 24-7-10-11-5zm11 5L29 4M8 22l-4 4m8-1-3 4',
+  crowd: 'M8 8a2 2 0 1 0-4 0 2 2 0 0 0 4 0zM15 8a2 2 0 1 0-4 0 2 2 0 1 0 4 0zM22 8a2 2 0 1 0-4 0 2 2 0 1 0 4 0zM13 13l3 4 3-4M16 17v7m-5 3h10',
+  chip: 'M11 11h10v10H11zM16 11V6m0 20v-5M11 16H6m20 0h-5M13 26h6',
 };
 
 const people: {name: Pair; field: Pair; icon: keyof typeof marks; href: string}[] = [
   {name: ['陈建营','Jianying Chen'], field: ['海洋桩基冲刷','Scour around offshore piles'], icon: 'pile', href: 'current/#chen'},
+  {name: ['龚达宣','Daxuan Gong'], field: ['地下空间疏散仿真','Underground evacuation simulation'], icon: 'crowd', href: 'current/#gong'},
   {name: ['赖正首','Zhengshou Lai'], field: ['计算力学与颗粒材料','Computational mechanics'], icon: 'sand', href: '#lai'},
   {name: ['林科晓','Kexiao Lin'], field: ['路面湿滑识别与预警','Slippery road detection'], icon: 'rain', href: 'current/#lin'},
   {name: ['刘明靖','Mingjing Liu'], field: ['固液气三相流','Three-phase flow'], icon: 'flow', href: 'current/#liu-m'},
   {name: ['刘晔','Ye Liu'], field: ['隧道工程与大模型','AI for tunnel engineering'], icon: 'tunnel', href: 'current/#liu-y'},
+  {name: ['陆雯','Wen Lu'], field: ['GeoSim Agent 智能体','GeoSim Agent'], icon: 'chip', href: 'current/#lu-wen'},
   {name: ['卢昱州','Yuzhou Lu'], field: ['海上风机结构分析项目','Offshore turbine project'], icon: 'wind', href: 'current/#lu'},
   {name: ['赛尔吉德','Saierjide'], field: ['海洋岩土工程','Marine geotechnics'], icon: 'sea', href: 'current/#saierjide'},
 ];
