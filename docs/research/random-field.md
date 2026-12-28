@@ -8,7 +8,6 @@
 
 ![随机场建模与岩土工程可靠度示意图](/img/research/random-field.webp)
 
-<p align="center"><em>随机场建模与岩土工程可靠度概念示意图（ClaudeBot生成）</em></p>
 
 ## 核心研究内容
 

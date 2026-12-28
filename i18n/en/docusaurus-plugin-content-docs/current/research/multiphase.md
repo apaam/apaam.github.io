@@ -8,7 +8,6 @@ Resolving flow around every grain captures shape effects at a high computational
 
 ![Multiscale Fluid-Structure Coupling and Multiphase Flow Simulation](/img/research/multiphase.webp)
 
-<p align="center"><em>Conceptual schematic of multiscale fluid-structure coupling and multiphase flow simulation (ClaudeBot generated)</em></p>
 
 ## Core Research Contents
 

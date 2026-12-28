@@ -18,7 +18,6 @@ This project innovatively couples the open-source CFD software OpenFOAM with the
 
 ![CFD-DEM coupled simulation of calcareous sand particle settling](/img/innovation/2023-calcareous-sand.webp)
 
-<p align="center"><em>Conceptual schematic of CFD-DEM coupled settling simulation of calcareous sand particles (ClaudeBot generated)</em></p>
 
 ## Research Content
 

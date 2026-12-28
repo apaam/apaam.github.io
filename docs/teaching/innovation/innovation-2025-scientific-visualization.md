@@ -16,7 +16,6 @@
 
 ![光线追踪科学计算可视化渲染示意图](/img/innovation/2025-scientific-visualization.webp)
 
-<p align="center"><em>GPU光线追踪科学计算可视化概念示意图（ClaudeBot生成）</em></p>
 
 ## 研究内容
 

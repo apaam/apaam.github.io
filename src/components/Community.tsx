@@ -69,6 +69,12 @@ type Story = {
 // Curated introductions to published posts. A date is the post month.
 const journal: Story[] = [
   {
+    slug: 'gongdaxuan-inno-evacuation-platform', date: '2026.12', topic: 'making',
+    title: ['达宣的大创结题了', 'A platform for evacuation drills'],
+    text: ['龚达宣搭了一个地下空间疏散仿真平台原型：Java 控制台、Unity 渲染、Python 求解，还留了一个 MCP 接口给 AI 智能体。','Daxuan Gong built an evacuation simulation prototype: a Java console, Unity rendering, Python solving — plus an MCP interface for AI agents.'],
+    image: 'innovation/2026-underground-evacuation.webp', featured: true,
+  },
+  {
     slug: 'agent-develop-competition', date: '2026.12', topic: 'sharing',
     title: ['把科研里的难题带上答辩台', 'From a research question to a demo'],
     text: ['李旭东、陆雯和宋佳乐把文献研读、岩土建模中的问题带到比赛现场，展示他们一起做的 GeoSim Agent。','Xudong Li, Wen Lu and Jiale Song presented GeoSim Agent, their experiment in using AI to help with literature reviews and geotechnical modelling.'],

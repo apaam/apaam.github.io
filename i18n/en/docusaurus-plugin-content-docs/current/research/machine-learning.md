@@ -8,7 +8,6 @@ We separate grains from pores in X-ray CT images and reconstruct their three-dim
 
 ![Intelligent Characterization and Data-Driven Modeling of Granular Materials](/img/research/machine-learning.webp)
 
-<p align="center"><em>Conceptual schematic of intelligent characterization and data-driven modeling of granular materials (ClaudeBot generated)</em></p>
 
 ## Core Research Contents
 

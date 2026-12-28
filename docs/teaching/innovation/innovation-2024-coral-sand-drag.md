@@ -18,7 +18,6 @@
 
 ![岛礁珊瑚砂拖曳力CFD-DEM数值模拟示意图](/img/innovation/2024-coral-sand.webp)
 
-<p align="center"><em>真实形态珊瑚砂颗粒CFD-DEM沉降模拟概念示意图（ClaudeBot生成）</em></p>
 
 ## 研究内容
 

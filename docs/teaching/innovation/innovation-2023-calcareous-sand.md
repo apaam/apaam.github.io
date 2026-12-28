@@ -18,7 +18,6 @@
 
 ![南海钙质砂拖曳力CFD-DEM耦合数值模拟示意图](/img/innovation/2023-calcareous-sand.webp)
 
-<p align="center"><em>钙质砂颗粒CFD-DEM耦合沉降模拟概念示意图（ClaudeBot生成）</em></p>
 
 ## 研究内容
 

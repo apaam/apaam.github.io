@@ -8,7 +8,6 @@ Approximating grains as spheres simplifies a simulation but loses corners and su
 
 ![Irregular Particle DEM Methods and Intelligent Computing](/img/research/algorithms.webp)
 
-<p align="center"><em>Conceptual schematic of irregular particle DEM methods and intelligent computing (ClaudeBot generated)</em></p>
 
 ## Core Research Contents
 

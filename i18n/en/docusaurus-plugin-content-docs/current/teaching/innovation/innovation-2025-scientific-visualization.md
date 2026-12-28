@@ -16,7 +16,6 @@ Depth, shadows and material cues help readers distinguish individual grains in a
 
 ![Ray-traced scientific computing visualization rendering](/img/innovation/2025-scientific-visualization.webp)
 
-<p align="center"><em>Conceptual schematic of GPU ray-traced scientific computing visualization (ClaudeBot generated)</em></p>
 
 ## Research Content
 

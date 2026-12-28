@@ -15,4 +15,3 @@ The [teaching section](/en/docs/teaching/) covers courses, student projects and 
 
 ![Homepage of the group website (screenshot)](/img/blog/2026-site-launch-homepage.webp)
 
-<p align="center"><em>Homepage of the group website (screenshot)</em></p>

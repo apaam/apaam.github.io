@@ -8,7 +8,6 @@ Soil strength and porosity can vary even between nearby locations. We use random
 
 ![Random Field Modeling and Geotechnical Reliability](/img/research/random-field.webp)
 
-<p align="center"><em>Conceptual schematic of random field modeling and geotechnical reliability (ClaudeBot generated)</em></p>
 
 ## Core Research Contents
 

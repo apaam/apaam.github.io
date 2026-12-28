@@ -18,7 +18,6 @@ Coral sand particles have irregular shapes and developed internal pores. Traditi
 
 ![CFD-DEM numerical simulation of coral sand drag force](/img/innovation/2024-coral-sand.webp)
 
-<p align="center"><em>Conceptual schematic of CFD-DEM settling simulation of real-shaped coral sand particles (ClaudeBot generated)</em></p>
 
 ## Research Content
 

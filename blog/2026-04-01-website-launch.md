@@ -15,4 +15,3 @@ APAAM 课题组网站上线了。欢迎了解我们的[研究方向](/docs/resea
 
 ![课题组网站首页（截图）](/img/blog/2026-site-launch-homepage.webp)
 
-<p align="center"><em>课题组网站首页（截图）</em></p>
