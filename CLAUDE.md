@@ -4,10 +4,10 @@
 
 APAAM Group 官方网站，基于 Docusaurus v3.8.1 构建，React 19 + TypeScript。同时作为 Zhengshou Lai（中山大学土木工程学院副教授）的个人学术主页。
 
-**数据来源**：所有内容来自 `myacademia/`。mywebpage 是只读展示层，不维护独立数据。
+**数据来源**：所有内容来自 `myacademia/`。apaam-webpage 是只读展示层，不维护独立数据。
 
 ```
-myacademia/                    mywebpage/
+myacademia/                    apaam-webpage/
 ├── 00-cv/cv-zh.md    ─────→  docs/about/index.md (profile)
 ├── 10-publications/  ─────→  docs/publications/index.md
 │   └── */*.pdf       ─────→  static/pdf/* (manual copy)
@@ -30,7 +30,7 @@ myacademia/                    mywebpage/
 | 动画 | Framer Motion |
 | 公式 | remark-math + rehype-katex + KaTeX CSS |
 | i18n | Docusaurus 内置 i18n |
-| 构建 | npm scripts + 自定义 `mywebpage` CLI |
+| 构建 | npm scripts + 自定义 `apaam-webpage` CLI |
 
 ## 目录结构
 
@@ -102,20 +102,20 @@ npm run typecheck
 npm run write-translations
 ```
 
-### mywebpage CLI
+### apaam-webpage CLI
 
 ```bash
 make install                  # 安装 CLI 到 ~/.local/bin
 
-mywebpage build               # 构建
-mywebpage build -c            # 清缓存后构建
-mywebpage build -s 3000       # 构建后启动服务
-mywebpage server start        # 后台启动服务
-mywebpage server stop         # 停止后台服务
-mywebpage server status       # 查看状态
-mywebpage server restart      # 重启
-mywebpage update              # 重新安装 CLI
-mywebpage uninstall           # 卸载 CLI
+apaam-webpage build               # 构建
+apaam-webpage build -c            # 清缓存后构建
+apaam-webpage build -s 3000       # 构建后启动服务
+apaam-webpage server start        # 后台启动服务
+apaam-webpage server stop         # 停止后台服务
+apaam-webpage server status       # 查看状态
+apaam-webpage server restart      # 重启
+apaam-webpage update              # 重新安装 CLI
+apaam-webpage uninstall           # 卸载 CLI
 
 make uninstall                # 卸载 CLI
 ```

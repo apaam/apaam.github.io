@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Resolve mywebpage Markdown file order for PDF export matching site navbar + sidebar order."""
+"""Resolve apaam-webpage Markdown file order for PDF export matching site navbar + sidebar order."""
 
 from __future__ import annotations
 
