@@ -6,13 +6,12 @@ tags: [news, competition, award]
 date: 2026-12-25
 ---
 
-On December 20, 2026, the first Agent Development Competition, hosted by the School of Intelligent Systems Engineering at Sun Yat-sen University, concluded successfully at the Shenzhen campus. The team “GeoSim Agent：岩土数值模拟科研智能体”, advised by our group, won Third Prize, while another student team, “火灵·厌氧反应器智能诊断 Agent”, won Second Prize.
+On December 20, 2026, the first Agent Development Competition at Sun Yat-sen University concluded successfully at the Shenzhen campus. The team “GeoSim Agent：岩土数值模拟科研智能体”, advised by our group, won Third Prize.
 
 <!-- truncate -->
 
 **Award-winning Teams:**
 
-- Second Prize: “火灵·厌氧反应器智能诊断 Agent” — Liu Shanmiao, Lin Feng, Wei Xiqing
 - Third Prize: “GeoSim Agent：岩土数值模拟科研智能体” — Li Xudong, Lu Wen, Song Jiale, a student team advised by our group
 
 ![Award List](/img/blog/2026-agent-competition-awards.jpg)
@@ -21,15 +20,15 @@ On December 20, 2026, the first Agent Development Competition, hosted by the Sch
 
 **Competition Information:**
 
-- Competition: The 1st Agent Development Competition, School of Intelligent Systems Engineering, Sun Yat-sen University
-- Awards: one Third Prize (another student team won one Second Prize)
+- Competition: The 1st Agent Development Competition, Sun Yat-sen University
+- Awards: Third Prize
 - Final Defense: December 20, 2026, East 2-101, Shenzhen Campus
 
 ---
 
 ## About the Competition
 
-Hosted by the School of Intelligent Systems Engineering and organized by its graduate student union, the competition attracted 219 students from all three campuses of SYSU, forming 73 teams, with participants from many disciplines across the university. Emphasizing graduate-undergraduate collaboration, every team consisted of both graduate and undergraduate students, with projects spanning research assistance, learning support, career development, and campus services. After an online preliminary review, 30 teams advanced to the final defense, where 2 first prizes, 4 second prizes, and 6 third prizes were awarded.
+The competition attracted 219 students from all three campuses of SYSU, forming 73 teams, with participants from many disciplines across the university. Emphasizing graduate-undergraduate collaboration, every team consisted of both graduate and undergraduate students, with projects spanning research assistance, learning support, career development, and campus services. After an online preliminary review, 30 teams advanced to the final defense, where 2 first prizes, 4 second prizes, and 6 third prizes were awarded.
 
 ![Final Defense](/img/blog/2026-agent-competition-defense.jpg)
 
@@ -39,6 +38,6 @@ Hosted by the School of Intelligent Systems Engineering and organized by its gra
 
 <center><em>On-site project demonstration</em></center>
 
-“GeoSim Agent：岩土数值模拟科研智能体” targets research workflows in geotechnical numerical simulation, exploring agent-based assistance for literature review, modeling, and coordination of complex tasks. “火灵·厌氧反应器智能诊断 Agent” combines civil and software engineering expertise to address intelligent diagnosis of anaerobic reactor operating conditions. Both teams combined disciplinary knowledge with agent development to tackle real research and engineering problems.
+“GeoSim Agent：岩土数值模拟科研智能体” targets research workflows in geotechnical numerical simulation, exploring agent-based assistance for literature review, modeling, and coordination of complex tasks — combining disciplinary knowledge with agent development to tackle real research and engineering problems.
 
 This post is adapted from the WeChat article “以赛促创 | 智能工程学院第一届智能体（Agent）开发竞赛圆满收官” published by the School of Intelligent Systems Engineering, SYSU.
