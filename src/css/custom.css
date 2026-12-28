@@ -1305,6 +1305,18 @@ aside h3[class*='sidebar'] {
   margin: 0 0 .85rem;
   border-radius: 6px;
 }
+
+/* AI-generated illustrations carry their own light background; feather the
+   edges with an elliptical mask so they blend into the surrounding surface.
+   Photos (jpg certificates, on-site shots) are excluded on purpose. */
+img[src*="/img/research/"],
+img[src*="/img/innovation/"],
+img[src*="/img/blog/2026-sam-cae-"],
+img[src*="/img/blog/2026-site-launch-"],
+img[src*="/img/community/desk.webp"] {
+  -webkit-mask-image: radial-gradient(135% 135% at 50% 50%, #000 62%, transparent 86%);
+  mask-image: radial-gradient(135% 135% at 50% 50%, #000 62%, transparent 86%);
+}
 .markdown a[href*="/teaching/courses/"]:has(> img) {
   display: flex;
   gap: 1rem;
