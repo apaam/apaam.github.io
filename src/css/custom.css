@@ -1206,6 +1206,19 @@ html {
   --ifm-col-width: calc(7/12 * 100%);
 }
 
+/* Blog grid on phones: stack the rails so the article column fills the
+   viewport instead of keeping a squeezed 7/12 + 2/12 pair. */
+@media screen and (max-width: 996px) {
+  .journal-pages .row {
+    display: block;
+  }
+  .journal-pages .row > .col {
+    --ifm-col-width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+  }
+}
+
 /* ============================================================================
    Unified sidebar system (2026-12)
    左栏 = 导航：14px，正文墨色，悬停/选中转主题色，无背景块。
