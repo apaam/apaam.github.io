@@ -6,14 +6,14 @@ tags: [news, competition, award]
 date: 2026-12-25
 ---
 
-On December 20, 2026, the first Agent Development Competition, hosted by the School of Intelligent Systems Engineering at Sun Yat-sen University, concluded successfully at the Shenzhen campus. The team “GeoSim Agent：岩土数值模拟科研智能体”, advised by our group, won Third Prize, while another student team from the School of Civil Engineering, “火灵·厌氧反应器智能诊断 Agent”, won Second Prize.
+On December 20, 2026, the first Agent Development Competition, hosted by the School of Intelligent Systems Engineering at Sun Yat-sen University, concluded successfully at the Shenzhen campus. The team “GeoSim Agent：岩土数值模拟科研智能体”, advised by our group, won Third Prize, while another student team, “火灵·厌氧反应器智能诊断 Agent”, won Second Prize.
 
 <!-- truncate -->
 
 **Award-winning Teams:**
 
-- Second Prize: “火灵·厌氧反应器智能诊断 Agent” — Liu Shanmiao (School of Civil Engineering), Lin Feng (School of Civil Engineering), Wei Xiqing (School of Software Engineering)
-- Third Prize: “GeoSim Agent：岩土数值模拟科研智能体” — Li Xudong, Lu Wen, Song Jiale (all from the School of Civil Engineering), a student team advised by our group
+- Second Prize: “火灵·厌氧反应器智能诊断 Agent” — Liu Shanmiao, Lin Feng, Wei Xiqing
+- Third Prize: “GeoSim Agent：岩土数值模拟科研智能体” — Li Xudong, Lu Wen, Song Jiale, a student team advised by our group
 
 ![Award List](/img/blog/2026-agent-competition-awards.jpg)
 
@@ -22,14 +22,14 @@ On December 20, 2026, the first Agent Development Competition, hosted by the Sch
 **Competition Information:**
 
 - Competition: The 1st Agent Development Competition, School of Intelligent Systems Engineering, Sun Yat-sen University
-- Awards: one Third Prize (another student team from the School of Civil Engineering won one Second Prize)
+- Awards: one Third Prize (another student team won one Second Prize)
 - Final Defense: December 20, 2026, East 2-101, Shenzhen Campus
 
 ---
 
 ## About the Competition
 
-Hosted by the School of Intelligent Systems Engineering and organized by its graduate student union, the competition attracted 219 students from all three campuses of SYSU, forming 73 teams covering the School of Intelligent Systems Engineering, the School of Civil Engineering, the School of Computer Science and Engineering, and more. Emphasizing graduate-undergraduate collaboration, every team consisted of both graduate and undergraduate students, with projects spanning research assistance, learning support, career development, and campus services. After an online preliminary review, 30 teams advanced to the final defense, where 2 first prizes, 4 second prizes, and 6 third prizes were awarded.
+Hosted by the School of Intelligent Systems Engineering and organized by its graduate student union, the competition attracted 219 students from all three campuses of SYSU, forming 73 teams, with participants from many disciplines across the university. Emphasizing graduate-undergraduate collaboration, every team consisted of both graduate and undergraduate students, with projects spanning research assistance, learning support, career development, and campus services. After an online preliminary review, 30 teams advanced to the final defense, where 2 first prizes, 4 second prizes, and 6 third prizes were awarded.
 
 ![Final Defense](/img/blog/2026-agent-competition-defense.jpg)
 
