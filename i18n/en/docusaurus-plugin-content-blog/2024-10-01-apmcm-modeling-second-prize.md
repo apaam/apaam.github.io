@@ -16,7 +16,6 @@ The student team guided by our group won the Second Prize (Undergraduate Group) 
 
 ![Award Certificate](/img/blog/2024-apmcm-second-prize.jpg)
 
-<center><em>Award Certificate</em></center>
 
 **Competition Information:**
 - Competition: 14th APMCM Asia and Pacific Mathematical Contest in Modeling

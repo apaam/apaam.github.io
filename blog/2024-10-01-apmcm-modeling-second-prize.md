@@ -16,7 +16,6 @@ date: 2024-10-01
 
 ![获奖证书](/img/blog/2024-apmcm-second-prize.jpg)
 
-<center><em>获奖证书</em></center>
 
 **竞赛信息：**
 - 竞赛名称：第十四届APMCM亚太地区大学生数学建模竞赛

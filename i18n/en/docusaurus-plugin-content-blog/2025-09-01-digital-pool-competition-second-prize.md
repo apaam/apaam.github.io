@@ -16,7 +16,6 @@ The student team guided by our group won the Second Prize (Numerical Group) in t
 
 ![Award Certificate](/img/blog/2025-digital-pool-second-prize.jpg)
 
-<center><em>Award Certificate</em></center>
 
 **Competition Information:**
 - Competition: 1st “Hailutong Cup” Digital Pool Competition and Pioneer Intelligent Computing Special Session, campus round

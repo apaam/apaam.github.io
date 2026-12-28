@@ -16,7 +16,6 @@ date: 2025-09-01
 
 ![获奖证书](/img/blog/2025-digital-pool-second-prize.jpg)
 
-<center><em>获奖证书</em></center>
 
 **竞赛信息：**
 - 竞赛名称：首届“海路通杯”数智水池大赛暨先导智算专项校内赛

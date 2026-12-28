@@ -19,17 +19,15 @@ SAM 国产结构分析软件应用竞赛（又称“奥蓝托杯”国产工业 
 
 作品《基于 SAM 与 Abaqus 的海上风机结构静力与模态分析对比研究》以海上风机为对象，建立包含塔筒、机舱、轮毂及简化叶片的有限元模型，采用 SAM 与 Abaqus 进行静力与模态分析对比。
 
-![风机几何模型](/img/blog/2026-sam-cae-geometry.webp)
+![海上风机整体几何模型](/img/blog/2026-sam-cae-geometry.webp)
 
-<center><em>海上风机整体几何模型</em></center>
 
 结果表明 SAM 与 Abaqus 在9种典型工况下整体一致性较高：
 - 静力分析：塔顶位移相对误差 2.1%~3.5%，最大等效应力相对误差 1.8%~3.2%
 - 模态分析：各阶固有频率相对误差均小于 1.5%
 
-![分析结果对比](/img/blog/2026-sam-cae-results.webp)
+![典型工况应力与位移云图对比](/img/blog/2026-sam-cae-results.webp)
 
-<center><em>典型工况应力与位移云图对比</em></center>
 
 研究验证了国产 CAE 软件 SAM 在风电结构分析中的工程适用性。
 

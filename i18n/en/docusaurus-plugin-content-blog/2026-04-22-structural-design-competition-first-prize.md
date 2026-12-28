@@ -19,7 +19,6 @@ The team “凡事不要太绝队”, advised by our group, won first prize in t
 
 ![Award Certificate](/img/blog/2026-structural-design-first-prize.jpg)
 
-<center><em>Award Certificate</em></center>
 
 **Competition Information:**
 - Competition: 7th Departmental Structural Design Competition
@@ -34,10 +33,8 @@ The theme of this year's competition was **"Structural Design and Fabrication of
 
 ![Model Weighing (121.4g)](/img/blog/2026-structural-design-weighing.jpg)
 
-<center><em>Model Weighing — 121.4g</em></center>
 
 ![Model Load Testing](/img/blog/2026-structural-design-loading.jpg)
 
-<center><em>Model Load Testing</em></center>
 
 The project **"就是209号"** by "凡事不要太绝队" featured a truss-frame chassis weighing only 121.4g. Through lightweight design while maintaining load-bearing capacity, the model performed excellently in the loading test and ultimately won the First Prize.

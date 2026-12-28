@@ -19,7 +19,6 @@ date: 2026-04-22
 
 ![获奖证书](/img/blog/2026-structural-design-first-prize.jpg)
 
-<center><em>获奖证书</em></center>
 
 **竞赛信息：**
 - 竞赛名称：院内第七届结构设计竞赛
@@ -34,10 +33,8 @@ date: 2026-04-22
 
 ![作品模型（称重：121.4g）](/img/blog/2026-structural-design-weighing.jpg)
 
-<center><em>作品模型 — 称重（121.4g）</em></center>
 
 ![作品加载测试](/img/blog/2026-structural-design-loading.jpg)
 
-<center><em>作品加载测试</em></center>
 
 “凡事不要太绝队”的作品**“就是209号”**模型自重仅121.4g，采用桁架式车架结构，在保证承载能力的同时实现了轻量化设计，最终在加载测试中表现优异，成功夺得一等奖。

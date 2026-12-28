@@ -27,11 +27,9 @@ Each team chose between 20 and 40 bags of glass beads weighing 500 g each. A hea
 
 ![Model Weighing (121.4g)](/img/blog/2026-structural-design-weighing.jpg)
 
-<center><em>Model Weighing — 121.4g</em></center>
 
 ![Model Load Testing](/img/blog/2026-structural-design-loading.jpg)
 
-<center><em>Model Load Testing</em></center>
 
 This project adopted a truss-frame chassis structure. Through lightweight design while maintaining load-bearing capacity (self-weight only 121.4g), the model performed excellently in the loading test and won the First Prize.
 

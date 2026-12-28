@@ -12,7 +12,6 @@ The Elsevier journal *Computers and Geotechnics* has announced its list of top r
 
 ![Award Certificate](/img/blog/2025-coge-top-reviewer.jpg)
 
-<center><em>Certificate of Excellence in Reviewing — Computers and Geotechnics 2025</em></center>
 
 **Journal Information:**
 - Journal: *Computers and Geotechnics*

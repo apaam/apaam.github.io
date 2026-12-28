@@ -14,9 +14,8 @@ date: 2026-12-25
 
 - 三等奖：“GeoSim Agent：岩土数值模拟科研智能体”——李旭东、陆雯、宋佳乐，课题组学生团队
 
-![获奖作品名单](/img/blog/2026-agent-competition-awards.jpg)
+![获奖作品名单（来源：中山大学智能工程学院）](/img/blog/2026-agent-competition-awards.jpg)
 
-<center><em>获奖作品名单（来源：中山大学智能工程学院）</em></center>
 
 **竞赛信息：**
 
@@ -32,11 +31,9 @@ date: 2026-12-25
 
 ![答辩现场](/img/blog/2026-agent-competition-defense.jpg)
 
-<center><em>参赛团队答辩现场</em></center>
 
 ![作品展示](/img/blog/2026-agent-competition-presentation.jpg)
 
-<center><em>参赛团队现场展示作品</em></center>
 
 “GeoSim Agent：岩土数值模拟科研智能体”面向岩土工程数值模拟的科研场景，尝试以智能体技术辅助文献研读、建模分析与复杂任务协同，将专业知识与智能体开发相结合，用技术回应真实科研与工程问题。
 

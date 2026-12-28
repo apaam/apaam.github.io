@@ -12,7 +12,6 @@ Elsevier 旗下国际期刊 *Computers and Geotechnics* 公布 2025 年度优秀
 
 ![获奖证书](/img/blog/2025-coge-top-reviewer.jpg)
 
-<center><em>Certificate of Excellence in Reviewing — Computers and Geotechnics 2025</em></center>
 
 **期刊信息：**
 - 期刊名称：*Computers and Geotechnics*

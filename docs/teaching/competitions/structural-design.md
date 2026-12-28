@@ -27,11 +27,9 @@
 
 ![作品模型（称重：121.4g）](/img/blog/2026-structural-design-weighing.jpg)
 
-<center><em>作品模型 — 称重（121.4g）</em></center>
 
 ![作品加载测试](/img/blog/2026-structural-design-loading.jpg)
 
-<center><em>作品加载测试</em></center>
 
 该作品采用桁架式车架结构，在保证承载能力的同时实现了轻量化设计（自重仅121.4g），在加载测试中表现优异，成功夺得一等奖。
 

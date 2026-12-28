@@ -14,9 +14,8 @@ On December 20, 2026, the first Agent Development Competition at Sun Yat-sen Uni
 
 - Third Prize: “GeoSim Agent：岩土数值模拟科研智能体” — Li Xudong, Lu Wen, Song Jiale, a student team advised by our group
 
-![Award List](/img/blog/2026-agent-competition-awards.jpg)
+![Award List (source: School of Intelligent Systems Engineering, SYSU)](/img/blog/2026-agent-competition-awards.jpg)
 
-<center><em>Award list (source: School of Intelligent Systems Engineering, SYSU)</em></center>
 
 **Competition Information:**
 
@@ -32,11 +31,9 @@ The competition attracted 219 students from all three campuses of SYSU, forming 
 
 ![Final Defense](/img/blog/2026-agent-competition-defense.jpg)
 
-<center><em>Final defense session</em></center>
 
 ![Project Presentation](/img/blog/2026-agent-competition-presentation.jpg)
 
-<center><em>On-site project demonstration</em></center>
 
 “GeoSim Agent：岩土数值模拟科研智能体” targets research workflows in geotechnical numerical simulation, exploring agent-based assistance for literature review, modeling, and coordination of complex tasks — combining disciplinary knowledge with agent development to tackle real research and engineering problems.
 
