@@ -67,16 +67,17 @@ type Story = {
   date: string;
   topic: keyof typeof categories;
   image: string;
-  featured?: boolean;
 };
 
-// Curated introductions to published posts. A date is the post month.
+// Curated introductions to published posts. A date is the post month
+// (YYYY.MM). The homepage shows the three newest stories automatically;
+// the full list with topic filters lives on /life.
 const journal: Story[] = [
   {
     slug: 'gongdaxuan-inno-evacuation-platform', date: '2026.12', topic: 'making',
     title: ['达宣的大创结题了', 'A platform for evacuation drills'],
     text: ['龚达宣搭了一个地下空间疏散仿真平台原型：Java 控制台、Unity 渲染、Python 求解，还留了一个 MCP 接口给 AI 智能体。','Daxuan Gong built an evacuation simulation prototype: a Java console, Unity rendering, Python solving — plus an MCP interface for AI agents.'],
-    image: 'innovation/2026-underground-evacuation.webp', featured: true,
+    image: 'innovation/2026-underground-evacuation.webp',
   },
   {
     slug: 'agent-develop-competition', date: '2026.12', topic: 'sharing',
@@ -88,19 +89,19 @@ const journal: Story[] = [
     slug: 'congratulations-2026-graduates', date: '2026.06', topic: 'together',
     title: ['祝贺 2026 届同学毕业', 'Congratulations to the class of 2026'],
     text: ['叶浩泳、郭子琦和张皓钦完成了各自的论文，研究砾石防砂、软黏土和柔性纤维绕流。祝三位毕业快乐！','Haoyong Ye, Ziqi Guo and Haoqin Zhang completed their theses on gravel filters, soft clay and flow around flexible fibers.'],
-    image: 'community/farewell.svg', featured: true,
+    image: 'community/farewell.svg',
   },
   {
     slug: 'structural-design-competition-first-prize', date: '2026.04', topic: 'making',
     title: ['一辆只有 121.4 克的竹车', 'A bamboo cart weighing 121.4 g'],
     text: ['何俊秀、蒋奕涵和龚达宣用竹片搭了一辆小车。装上玻璃颗粒后，它还得爬坡、转弯、过减速带。','Three students built a cart from strips of bamboo. Loaded with glass beads, it had to tackle slopes, bends and speed bumps.'],
-    image: 'blog/2026-structural-design-weighing.jpg', featured: true,
+    image: 'blog/2026-structural-design-weighing.jpg',
   },
   {
     slug: 'jiaoling-high-school-outreach', date: '2026.04', topic: 'sharing',
     title: ['在蕉岭中学，聊聊怎么选专业', 'Choosing a subject to study'],
     text: ['智能建造学什么？学土木工程以后能做什么？这是蕉岭中学同学们在交流中关心的问题。','At Jiaoling High School, a conversation about smart construction grew into a discussion of degrees and the paths they might open.'],
-    image: 'community/classroom.svg', featured: true,
+    image: 'community/classroom.svg',
   },
   {
     slug: 'sam-cae-competition-excellence-award', date: '2026.04', topic: 'making',
@@ -119,7 +120,8 @@ const journal: Story[] = [
 export function Journal({featured = false}: {featured?: boolean}) {
   const t = useCopy();
   const [topic,setTopic] = useState<Story['topic'] | 'all'>('all');
-  const stories = featured ? journal.filter(item => item.featured)
+  const stories = featured
+    ? [...journal].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3)
     : journal.filter(item => topic === 'all' || topic === item.topic);
   const options = ['all', ...Object.keys(categories)] as (Story['topic'] | 'all')[];
   return <>
