@@ -6,7 +6,7 @@ sidebar_position: 1
 
 ### 2027
 
-1. Huang, S., **Lai, Z.**#, Huang, L., & Li, C. (2027). Geometrically consistent periodic boundary treatment for irregularly shaped particle simulations in resolved CFD–DEM. *Computers and Geotechnics*, 203, 108835. [DOI](https://doi.org/10.1016/j.compgeo.2026.108835)
+1. Huang, S., **Lai, Z.**#, Huang, L., & Li, C. (2027). Geometrically consistent periodic boundary treatment for irregularly shaped particle simulations in resolved CFD–DEM. *Computers and Geotechnics*, 203, 108835. [DOI](https://doi.org/10.1016/j.compgeo.2026.108835) | [PDF](pathname:///pdf/first-or-correspondence/huang2027-geometrically-consistent-periodic-boundary-treatment.pdf)
 
 ### 2026
 
