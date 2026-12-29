@@ -201,6 +201,10 @@ const config: Config = {
               label: 'Phynexis',
               href: 'https://apaam.github.io/phynexis-webpage/',
             },
+            {
+              label: 'Xiaohe',
+              href: 'https://www.xiaohe.team/',
+            },
           ],
         },
         {
