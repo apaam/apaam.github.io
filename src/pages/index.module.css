@@ -100,7 +100,10 @@
 .study img {flex:none;}
 .invite > div {max-width:43rem;}
 .journalHeader .intro {margin:.85rem 0 1rem;}
-.journalHeader ~ .invite {border-top:1px solid var(--line);margin-top:3rem;padding-top:2.5rem;}
+/* /life: the invite block directly follows the journal grid, so it needs
+   its own breathing room. (The homepage invite sits inside a padded
+   section; that instance keeps the plain spacing.) */
+.main > .wrap > .invite {border-top:1px solid var(--line);margin-top:3rem;padding-top:2.5rem;}
 @media(max-width: 1000px) {
   .hero .wrap {grid-template-columns: 49% 51%;}
   .main .research {grid-template-columns:1fr 1fr;}
