@@ -8,19 +8,25 @@ sidebar_position: 2
 
 ### 2026
 
-1. **Lai, Z.** (2026). Neural network-driven shape representation and computational particle mechanics via signed distance fields. UKACM 2026, Liverpool, UK.
+1. **Lai, Z.** (2026). Field-Schema-Graph: An Underlying Data and Orchestration Framework for Multi-Method Numerical Simulation. CDEM 2026 (9th International Conference on Continuous-Discontinuous Numerical Methods and Applications & 6th Geotechnical Domestic Software Development Forum), Zhuhai, China.
 
-2. **Lai, Z.** (2026). Embedded Finite Element SDF-DEM Simulation of Deformable Particles. 8th National Conference on Computational Mechanics of Granular Materials, Beijing, China.
+2. **Lai, Z.** (2026). Agent-Driven Geotechnical Numerical Simulation. CHINA ROCK 2026 (23rd Chinese Rock Mechanics and Engineering Academic Annual Conference), Chengdu, China.
 
-3. **Lai, Z.** (2026). Computational Particle Mechanics via Neural Networks and Signed Distance Fields. AI-Rock 2026 (2nd Conference on Artificial Intelligence in Rock Mechanics and Engineering), Wuhan, China.
+3. **Lai, Z.** (2026). Neural network-driven shape representation and computational particle mechanics via signed distance fields. UKACM 2026, Liverpool, UK.
 
-4. **Lai, Z.** (2026). Hybrid Resolved CFD-DEM Considering Irregular Particle Morphology and Environmental Geotechnical Applications. 8th Young Scholars Forum on Environmental Geomechanics and Engineering, Taiyuan, China.
+4. **Lai, Z.** (2026). Embedded Finite Element SDF-DEM Simulation of Deformable Particles. 8th National Conference on Computational Mechanics of Granular Materials, Beijing, China.
 
-5. **Lai, Z.** (2026). Diffusion Model-Based Generation of Virtual Porous Granular Media. 9th Island-Reef Geotechnical Engineering Symposium, Xiamen, China.
+5. **Lai, Z.** (2026). Computational Particle Mechanics via Neural Networks and Signed Distance Fields. AI-Rock 2026 (2nd Conference on Artificial Intelligence in Rock Mechanics and Engineering), Wuhan, China.
 
-6. **Lai, Z.** (2026). Advances in DEM for Irregularly Shaped Particles and Software Development. Science Popularization Forum of the Rock Mechanics Society, Guangzhou, China. [Public Lecture]
+6. **Lai, Z.** (2026). Hybrid Resolved CFD-DEM Considering Irregular Particle Morphology and Environmental Geotechnical Applications. 8th Young Scholars Forum on Environmental Geomechanics and Engineering, Taiyuan, China.
 
-7. **Lai, Z.** (2026). Geotechnical Constitutive and Numerical Forum. Guangzhou, China. [Academic Exchange]
+7. **Lai, Z.** (2026). Diffusion Model-Based Generation of Virtual Porous Granular Media. 9th Island-Reef Geotechnical Engineering Symposium, Xiamen, China.
+
+8. **Lai, Z.** (2026). Advances in DEM for Irregularly Shaped Particles and Software Development. Science Popularization Forum of the Rock Mechanics Society, Guangzhou, China. [Public Lecture]
+
+9. **Lai, Z.** (2026). Geotechnical Constitutive and Numerical Forum. Guangzhou, China. [Academic Exchange]
+
+Also served as a member of the Organizing Committee and the Academic Committee of CDEM 2026 (Zhuhai), and as a member of the Organizing Committee and a session chair at the 3rd Symposium on Disaster Prevention and Mitigation of Transportation Infrastructure & 2nd XU Bangdong Lecture (Zhuhai).
 
 ### 2025
 
