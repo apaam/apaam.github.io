@@ -23,15 +23,15 @@ const marks = {
 };
 
 const people: {name: Pair; field: Pair; icon: keyof typeof marks; href: string}[] = [
-  {name: ['陈建营','Jianying Chen'], field: ['海洋桩基冲刷','Scour around offshore piles'], icon: 'pile', href: 'current/#chen'},
-  {name: ['龚达宣','Daxuan Gong'], field: ['地下空间疏散仿真','Underground evacuation simulation'], icon: 'crowd', href: 'current/#gong'},
   {name: ['赖正首','Zhengshou Lai'], field: ['计算力学与颗粒材料','Computational mechanics'], icon: 'sand', href: '#lai'},
-  {name: ['林科晓','Kexiao Lin'], field: ['路面湿滑识别与预警','Slippery road detection'], icon: 'rain', href: 'current/#lin'},
+  {name: ['陈建营','Jianying Chen'], field: ['海洋桩基冲刷','Scour around offshore piles'], icon: 'pile', href: 'current/#chen'},
   {name: ['刘明靖','Mingjing Liu'], field: ['固液气三相流','Three-phase flow'], icon: 'flow', href: 'current/#liu-m'},
+  {name: ['林科晓','Kexiao Lin'], field: ['路面湿滑识别与预警','Slippery road detection'], icon: 'rain', href: 'current/#lin'},
   {name: ['刘晔','Ye Liu'], field: ['隧道工程与大模型','AI for tunnel engineering'], icon: 'tunnel', href: 'current/#liu-y'},
-  {name: ['陆雯','Wen Lu'], field: ['GeoSim Agent 智能体','GeoSim Agent'], icon: 'chip', href: 'current/#lu-wen'},
-  {name: ['卢昱州','Yuzhou Lu'], field: ['海上风机结构分析项目','Offshore turbine project'], icon: 'wind', href: 'current/#lu'},
   {name: ['赛尔吉德','Saierjide'], field: ['海洋岩土工程','Marine geotechnics'], icon: 'sea', href: 'current/#saierjide'},
+  {name: ['龚达宣','Daxuan Gong'], field: ['地下空间疏散仿真','Underground evacuation simulation'], icon: 'crowd', href: 'current/#gong'},
+  {name: ['卢昱州','Yuzhou Lu'], field: ['海上风机结构分析项目','Offshore turbine project'], icon: 'wind', href: 'current/#lu'},
+  {name: ['陆雯','Wen Lu'], field: ['GeoSim Agent 智能体','GeoSim Agent'], icon: 'chip', href: 'current/#lu-wen'},
 ];
 
 export function People() {
