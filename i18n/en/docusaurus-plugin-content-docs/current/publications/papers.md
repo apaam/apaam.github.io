@@ -4,6 +4,10 @@ sidebar_position: 1
 
 # Journal Papers
 
+### 2027
+
+1. Huang, S., **Lai, Z.**#, Huang, L., & Li, C. (2027). Geometrically consistent periodic boundary treatment for irregularly shaped particle simulations in resolved CFD–DEM. *Computers and Geotechnics*, 203, 108835. [DOI](https://doi.org/10.1016/j.compgeo.2026.108835)
+
 ### 2026
 
 1. **Lai, Z.**, Huang, S., Kong, Y., Zhao, S., Zhao, J., & Huang, L. (2026). Hybrid resolved-unresolved CFD-DEM framework for multiscale fluid-particle systems with irregular-shaped and polydisperse particles. *Journal of Computational Physics*, 554, 114759. [DOI](https://doi.org/10.1016/j.jcp.2026.114759) | [PDF](pathname:///pdf/first-or-correspondence/lai2026-hybrid-resolved-unresolved-cfd-dem.pdf)
