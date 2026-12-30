@@ -144,6 +144,11 @@ const config: Config = {
           type: 'localeDropdown',
           position: 'right',
         },
+        {
+          type: 'custom-feedback',
+          position: 'right',
+          productId: 'apaam-webpage',
+        },
       ],
     },
     footer: {

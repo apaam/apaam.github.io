@@ -1,0 +1,435 @@
+/* Shared reader feedback navbar trigger & modal.
+ * Reads --xh-* tokens when present (xiaohe-webpage) and falls back to
+ * Docusaurus --ifm-* tokens (apaam-webpage / phynexis-webpage).
+ */
+
+.iconBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--xh-muted, var(--ifm-navbar-link-color, var(--ifm-font-color-base)));
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.iconBtn:hover {
+  background: var(--xh-hover-surface, var(--ifm-color-emphasis-200, rgba(0, 0, 0, 0.06)));
+  color: var(--xh-ink, var(--ifm-font-color-base));
+}
+
+.iconBtn:focus-visible {
+  outline: 2px solid var(--xh-lotus, var(--ifm-color-primary));
+  outline-offset: 2px;
+}
+
+.mobileTrigger {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  border: none;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(15, 20, 24, 0.45);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+.dialog {
+  --fb-bg: var(--xh-elevated, var(--ifm-background-color, #ffffff));
+  --fb-surface: var(--xh-panel, var(--ifm-background-surface-color, #f5f5f7));
+  --fb-hover: var(--xh-hover-surface, var(--ifm-background-secondary, #ececee));
+  --fb-ink: var(--xh-ink, var(--ifm-font-color-base, #1d1d1f));
+  --fb-muted: var(--xh-muted, var(--ifm-font-color-secondary, #5c6368));
+  --fb-line: var(--xh-card-line, var(--ifm-border-color-strong, rgba(0, 0, 0, 0.14)));
+  --fb-accent: var(--xh-lotus, var(--ifm-color-primary, #0d7377));
+  --fb-accent-fg: var(--xh-lotus-fg, #ffffff);
+
+  width: 100%;
+  max-width: 460px;
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  padding: 1.25rem 1.35rem;
+  border-radius: 12px;
+  border: 1px solid var(--fb-line);
+  background: var(--fb-bg);
+  color: var(--fb-ink);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.2);
+  font-family: var(--xh-font, var(--ifm-font-family-base));
+}
+
+:global([data-theme='dark']) .backdrop {
+  background: rgba(0, 0, 0, 0.65);
+}
+
+:global([data-theme='dark']) .dialog {
+  box-shadow: 0 20px 56px rgba(0, 0, 0, 0.55);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--fb-ink);
+}
+
+.subtitle {
+  margin: 0.25rem 0 0;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--fb-muted);
+}
+
+.closeBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--fb-muted);
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.closeBtn:hover {
+  background: var(--fb-hover);
+  color: var(--fb-ink);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.pageContext {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.65rem;
+  border-radius: 7px;
+  background: var(--fb-surface);
+  font-size: 0.78rem;
+  color: var(--fb-muted);
+  overflow: hidden;
+}
+
+.pageContextLabel {
+  flex-shrink: 0;
+}
+
+.pageContextPath {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--fb-ink);
+  font-size: 0.78rem;
+}
+
+.segmented {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  padding: 3px;
+  border-radius: 8px;
+  background: var(--fb-surface);
+  border: 1px solid var(--fb-line);
+}
+
+.segmentBtn {
+  padding: 0.38rem 0.5rem;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--fb-muted);
+  font-size: 0.84rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.segmentBtn:hover {
+  color: var(--fb-ink);
+}
+
+.segmentBtnActive {
+  background: var(--fb-bg);
+  color: var(--fb-ink);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.fieldHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.label {
+  font-size: 0.83rem;
+  font-weight: 500;
+  color: var(--fb-ink);
+}
+
+.counter {
+  font-size: 0.74rem;
+  color: var(--fb-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.textarea,
+.input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.55rem 0.7rem;
+  border-radius: 8px;
+  border: 1px solid var(--fb-line);
+  background: var(--fb-bg);
+  color: var(--fb-ink);
+  font-family: inherit;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 96px;
+}
+
+.textarea:focus,
+.input:focus {
+  outline: none;
+  border-color: var(--fb-accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--fb-accent) 20%, transparent);
+}
+
+.attachRow {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.hiddenFile {
+  display: none;
+}
+
+.attachBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: 7px;
+  border: 1px solid var(--fb-line);
+  background: transparent;
+  color: var(--fb-ink);
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.attachBtn:hover:not(:disabled) {
+  background: var(--fb-hover);
+}
+
+.attachBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.attachHint {
+  font-size: 0.76rem;
+  color: var(--fb-muted);
+}
+
+.previewList {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.previewItem {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  border-radius: 7px;
+  overflow: hidden;
+  border: 1px solid var(--fb-line);
+}
+
+.previewImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.previewRemove {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.65);
+  color: #ffffff;
+  font-size: 13px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.errorText {
+  margin: 0;
+  font-size: 0.83rem;
+  color: #dc2626;
+}
+
+:global([data-theme='dark']) .errorText {
+  color: #f87171;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--fb-line);
+}
+
+.footerLeft {
+  min-width: 0;
+}
+
+.ideasLink {
+  font-size: 0.8rem;
+  color: var(--fb-muted);
+  text-decoration: none;
+}
+
+.ideasLink:hover {
+  color: var(--fb-accent);
+  text-decoration: underline;
+}
+
+.footerActions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  padding: 0.46rem 0.9rem;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.15s ease, background-color 0.15s ease;
+}
+
+.primaryBtn {
+  border: 1px solid transparent;
+  background: var(--fb-accent);
+  color: var(--fb-accent-fg);
+}
+
+.primaryBtn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.primaryBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.secondaryBtn {
+  border: 1px solid var(--fb-line);
+  background: transparent;
+  color: var(--fb-ink);
+}
+
+.secondaryBtn:hover:not(:disabled) {
+  background: var(--fb-hover);
+}
+
+.successBox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.4rem 0 0.1rem;
+}
+
+.successTitle {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--fb-ink);
+}
+
+.successBody {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--fb-muted);
+}
+
+.ticketRef {
+  margin: 0.15rem 0 0.6rem;
+  font-size: 0.8rem;
+  color: var(--fb-muted);
+}
+
+.successActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
