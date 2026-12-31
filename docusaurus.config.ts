@@ -144,11 +144,6 @@ const config: Config = {
           type: 'localeDropdown',
           position: 'right',
         },
-        {
-          type: 'custom-feedback',
-          position: 'right',
-          productId: 'apaam-webpage',
-        },
       ],
     },
     footer: {
@@ -205,10 +200,6 @@ const config: Config = {
             {
               label: 'Phynexis',
               href: 'https://apaam.github.io/phynexis-webpage/',
-            },
-            {
-              label: 'Xiaohe',
-              href: 'https://www.xiaohe.team/',
             },
           ],
         },

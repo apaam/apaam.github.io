@@ -62,9 +62,5 @@
   "link.item.label.nav.life": {
     "message": "生活",
     "description": "Group journal"
-  },
-  "link.item.label.Xiaohe": {
-    "message": "Xiaohe",
-    "description": "The label of footer link with label=Xiaohe linking to https://www.xiaohe.team/"
   }
 }
