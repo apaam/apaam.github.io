@@ -32,6 +32,18 @@ Marine Geotechnical Engineering
 
 <div class="student-profile">
 
+### Xudong Li {#li-xd}
+
+Numerical modelling
+
+<small>2026–Present</small>
+
+Team project · [GeoSim Agent, third prize at the university agent competition](/blog/agent-develop-competition)
+
+</div>
+
+<div class="student-profile">
+
 ### Mingjing Liu {#liu-m}
 
 Numerical methods for gas–liquid–solid three-phase flows
