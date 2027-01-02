@@ -32,6 +32,18 @@ sidebar_position: 2
 
 <div class="student-profile">
 
+### 李旭东 {#li-xd}
+
+数值模拟
+
+<small>2026–至今</small>
+
+一起做过的项目 · [GeoSim Agent 获校智能体开发竞赛三等奖](/blog/agent-develop-competition)
+
+</div>
+
+<div class="student-profile">
+
 ### 刘明靖 {#liu-m}
 
 固液气三相流数值方法
